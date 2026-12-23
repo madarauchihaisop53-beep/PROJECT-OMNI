@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      Phase 1 declares NO permissions.
+      Device identity (Build/Settings.Global), system memory
+      (ActivityManager), the internal storage partition (StatFs) and battery
+      state (sticky ACTION_BATTERY_CHANGED broadcast) are all readable by a
+      normal app without any permission. In particular there is no INTERNET
+      permission: OMNI Phase 1 is fully on-device. See docs/PERMISSIONS.md.
+    -->
+
+    <application
+        android:name=".OmniApplication"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OMNI">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.OMNI">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
