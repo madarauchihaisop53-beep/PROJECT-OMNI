@@ -56,7 +56,7 @@ jobs:
       - name: Resolve dependencies and assemble debug APK
         run: |
           set -o pipefail
-          ./gradlew :app:assembleDebug --stacktrace 2>&1 | tee /tmp/assemble.log
+          ./gradlew :app:assembleDebug --no-build-cache --stacktrace 2>&1 | tee /tmp/assemble.log
 
       - name: Run JVM unit tests (all modules)
         run: |
@@ -84,6 +84,8 @@ jobs:
           echo "===== DEPENDENCY TREES (debugCompileClasspath) =====" >> ci-diagnostics/latest.log
           ./gradlew :core:database:dependencies --configuration debugCompileClasspath >> ci-diagnostics/latest.log 2>&1 || true
           ./gradlew :data:battery:dependencies --configuration debugCompileClasspath >> ci-diagnostics/latest.log 2>&1 || true
+          echo "===== COMPILE --info (dagger classpath lines) =====" >> ci-diagnostics/latest.log
+          ./gradlew :core:database:compileDebugKotlin --no-build-cache --info 2>&1 | grep -i -E "dagger|hilt|classpath" | head -n 120 >> ci-diagnostics/latest.log || true
           echo "===== HILT ARTIFACTS IN GRADLE CACHE =====" >> ci-diagnostics/latest.log
           find ~/.gradle/caches/modules-2 -iname "*hilt*" -o -iname "*dagger*" 2>/dev/null | head -n 60 >> ci-diagnostics/latest.log || true
           git config user.name "github-actions[bot]"
