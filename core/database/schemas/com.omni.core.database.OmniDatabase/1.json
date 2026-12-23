@@ -1,0 +1,292 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "dbb79196270cf08a7d6a0f5583efb826",
+    "entities": [
+      {
+        "tableName": "snapshots",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `timestampEpochMs` INTEGER NOT NULL, `manufacturer` TEXT, `brand` TEXT, `model` TEXT, `deviceCodename` TEXT, `deviceName` TEXT, `androidVersionRelease` TEXT, `androidSdkInt` INTEGER, `hardware` TEXT, `board` TEXT, `productCodename` TEXT, `buildId` TEXT, `buildIncremental` TEXT, `buildCodename` TEXT, `securityPatch` TEXT, `supportedAbis` TEXT, `screenWidthPx` INTEGER, `screenHeightPx` INTEGER, `screenDensityDpi` INTEGER, `memoryTotalBytes` INTEGER, `memoryAvailableBytes` INTEGER, `memoryUsedBytes` INTEGER, `memoryUsedPercent` REAL, `memoryLowFlag` INTEGER, `memoryPressure` TEXT, `memoryAvailability` TEXT NOT NULL, `ownAppPssBytes` INTEGER, `ownAppPssAvailability` TEXT NOT NULL, `storageTotalBytes` INTEGER, `storageAvailableBytes` INTEGER, `storageUsedBytes` INTEGER, `storageUsedPercent` REAL, `ownCacheBytes` INTEGER, `storageAvailability` TEXT NOT NULL, `batteryPercent` REAL, `batteryStatus` TEXT, `batteryChargingSource` TEXT, `batteryPluggedIn` INTEGER, `batteryTemperatureCelsius` REAL, `batteryVoltageMillivolts` INTEGER, `batteryTechnology` TEXT, `batteryHealthReport` TEXT, `batteryAvailability` TEXT NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timestampEpochMs",
+            "columnName": "timestampEpochMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "manufacturer",
+            "columnName": "manufacturer",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "brand",
+            "columnName": "brand",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "model",
+            "columnName": "model",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "deviceCodename",
+            "columnName": "deviceCodename",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "deviceName",
+            "columnName": "deviceName",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "androidVersionRelease",
+            "columnName": "androidVersionRelease",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "androidSdkInt",
+            "columnName": "androidSdkInt",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "hardware",
+            "columnName": "hardware",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "board",
+            "columnName": "board",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "productCodename",
+            "columnName": "productCodename",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "buildId",
+            "columnName": "buildId",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "buildIncremental",
+            "columnName": "buildIncremental",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "buildCodename",
+            "columnName": "buildCodename",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "securityPatch",
+            "columnName": "securityPatch",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "supportedAbis",
+            "columnName": "supportedAbis",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "screenWidthPx",
+            "columnName": "screenWidthPx",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "screenHeightPx",
+            "columnName": "screenHeightPx",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "screenDensityDpi",
+            "columnName": "screenDensityDpi",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "memoryTotalBytes",
+            "columnName": "memoryTotalBytes",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "memoryAvailableBytes",
+            "columnName": "memoryAvailableBytes",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "memoryUsedBytes",
+            "columnName": "memoryUsedBytes",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "memoryUsedPercent",
+            "columnName": "memoryUsedPercent",
+            "affinity": "REAL",
+            "notNull": false
+          },
+          {
+            "fieldPath": "memoryLowFlag",
+            "columnName": "memoryLowFlag",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "memoryPressure",
+            "columnName": "memoryPressure",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "memoryAvailability",
+            "columnName": "memoryAvailability",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ownAppPssBytes",
+            "columnName": "ownAppPssBytes",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "ownAppPssAvailability",
+            "columnName": "ownAppPssAvailability",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "storageTotalBytes",
+            "columnName": "storageTotalBytes",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "storageAvailableBytes",
+            "columnName": "storageAvailableBytes",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "storageUsedBytes",
+            "columnName": "storageUsedBytes",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "storageUsedPercent",
+            "columnName": "storageUsedPercent",
+            "affinity": "REAL",
+            "notNull": false
+          },
+          {
+            "fieldPath": "ownCacheBytes",
+            "columnName": "ownCacheBytes",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "storageAvailability",
+            "columnName": "storageAvailability",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "batteryPercent",
+            "columnName": "batteryPercent",
+            "affinity": "REAL",
+            "notNull": false
+          },
+          {
+            "fieldPath": "batteryStatus",
+            "columnName": "batteryStatus",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "batteryChargingSource",
+            "columnName": "batteryChargingSource",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "batteryPluggedIn",
+            "columnName": "batteryPluggedIn",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "batteryTemperatureCelsius",
+            "columnName": "batteryTemperatureCelsius",
+            "affinity": "REAL",
+            "notNull": false
+          },
+          {
+            "fieldPath": "batteryVoltageMillivolts",
+            "columnName": "batteryVoltageMillivolts",
+            "affinity": "INTEGER",
+            "notNull": false
+          },
+          {
+            "fieldPath": "batteryTechnology",
+            "columnName": "batteryTechnology",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "batteryHealthReport",
+            "columnName": "batteryHealthReport",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "batteryAvailability",
+            "columnName": "batteryAvailability",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [],
+        "foreignKeys": []
+      }
+    ],
+    "views": [],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'dbb79196270cf08a7d6a0f5583efb826')"
+    ]
+  }
+}
