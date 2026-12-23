@@ -74,13 +74,13 @@ jobs:
         run: |
           set +e
           mkdir -p core/database/schemas
-          if git diff --quiet -- core/database/schemas; then
-            echo "Room schema unchanged."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add core/database/schemas
+          if git diff --cached --quiet; then
+            echo "Room schema unchanged."
+            exit 0
+          fi
           git commit -m "Add generated Room schema v1 [skip ci]"
           git push origin HEAD:${GITHUB_REF_NAME}
 
