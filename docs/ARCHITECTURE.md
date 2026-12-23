@@ -138,8 +138,9 @@ Home cards (it is a detail screen, not a sixth tab).
 
 ## Dependency injection
 
-Hilt. The Gradle plugin is applied only in `:app`; library/feature modules
-use `hilt-android` + the KSP compiler (for `@Binds` modules and
-`@HiltViewModel`s), which is the supported library-module setup.
+Hilt (Gradle plugin + KSP compiler, per the documented KSP setup). The
+plugin is applied in `:app` and in every library/feature module that
+contains Hilt annotations (`@Binds` modules, `@Provides`, `@HiltViewModel`);
+all such modules also carry `hilt-android` + `ksp(hilt-compiler)`.
 `TimeProvider` (injectable clock) is provided in `:app` so collectors and
 repositories are deterministically testable.
