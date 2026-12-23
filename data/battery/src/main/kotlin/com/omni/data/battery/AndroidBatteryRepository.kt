@@ -8,10 +8,6 @@ import android.os.BatteryManager
 import com.omni.core.common.TimeProvider
 import com.omni.core.model.BatteryTelemetry
 import com.omni.domain.BatteryRepository
-import dagger.Binds
-import dagger.Module
-import dagger.hilt.InstallIn
-import dagger.hilt.android.components.SingletonComponent
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.flow.Flow
@@ -74,13 +70,4 @@ class AndroidBatteryRepository @Inject constructor(
             timestampEpochMs = timeProvider.nowEpochMs()
         )
     }
-}
-
-@Module
-@InstallIn(SingletonComponent::class)
-abstract class BatteryModule {
-
-    @Binds
-    @Singleton
-    abstract fun bindBatteryRepository(repository: AndroidBatteryRepository): BatteryRepository
 }

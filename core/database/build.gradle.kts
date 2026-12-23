@@ -1,7 +1,6 @@
 plugins {
     alias(libs.plugins.android.library)
     alias(libs.plugins.kotlin.android)
-    alias(libs.plugins.hilt)
     alias(libs.plugins.ksp)
 }
 
@@ -41,10 +40,6 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.room.runtime)
     implementation(libs.room.ktx)
-    api(libs.hilt.android)
-    api(libs.dagger)
-    api(libs.hilt.core)
-    ksp(libs.hilt.compiler)
     ksp(libs.room.compiler)
 
     testImplementation(libs.junit)

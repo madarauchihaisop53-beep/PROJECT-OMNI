@@ -1,16 +1,8 @@
 package com.omni.core.database
 
-import android.content.Context
 import androidx.room.Database
-import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.migration.Migration
-import dagger.Module
-import dagger.Provides
-import dagger.hilt.InstallIn
-import dagger.hilt.android.qualifiers.ApplicationContext
-import dagger.hilt.components.SingletonComponent
-import javax.inject.Singleton
 
 /**
  * OMNI's local Room database (schema version 1).
@@ -44,24 +36,4 @@ abstract class OmniDatabase : RoomDatabase() {
  */
 object OmniMigrations {
     val ALL: Array<Migration> = emptyArray()
-}
-
-@Module
-@InstallIn(SingletonComponent::class)
-object DatabaseModule {
-
-    @Provides
-    @Singleton
-    fun provideDatabase(@ApplicationContext context: Context): OmniDatabase =
-        Room.databaseBuilder(
-            context,
-            OmniDatabase::class.java,
-            OmniDatabase.DATABASE_NAME
-        )
-            .addMigrations(*OmniMigrations.ALL)
-            .build()
-
-    @Provides
-    @Singleton
-    fun provideSnapshotDao(database: OmniDatabase): SnapshotDao = database.snapshotDao()
 }

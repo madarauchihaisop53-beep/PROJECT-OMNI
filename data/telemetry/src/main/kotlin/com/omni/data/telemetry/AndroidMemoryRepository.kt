@@ -6,10 +6,6 @@ import android.os.Process
 import com.omni.core.common.TimeProvider
 import com.omni.core.model.MemoryTelemetry
 import com.omni.domain.MemoryRepository
-import dagger.Binds
-import dagger.Module
-import dagger.hilt.InstallIn
-import dagger.hilt.android.components.SingletonComponent
 import dagger.hilt.android.qualifiers.ApplicationContext
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -52,13 +48,4 @@ class AndroidMemoryRepository @Inject constructor(
             timestampEpochMs = timeProvider.nowEpochMs()
         )
     }
-}
-
-@Module
-@InstallIn(SingletonComponent::class)
-abstract class MemoryModule {
-
-    @Binds
-    @Singleton
-    abstract fun bindMemoryRepository(repository: AndroidMemoryRepository): MemoryRepository
 }

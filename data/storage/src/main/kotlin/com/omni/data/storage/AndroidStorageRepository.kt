@@ -6,10 +6,6 @@ import android.os.StatFs
 import com.omni.core.common.TimeProvider
 import com.omni.core.model.StorageTelemetry
 import com.omni.domain.StorageRepository
-import dagger.Binds
-import dagger.Module
-import dagger.hilt.InstallIn
-import dagger.hilt.android.components.SingletonComponent
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -42,13 +38,4 @@ class AndroidStorageRepository @Inject constructor(
             timestampEpochMs = timeProvider.nowEpochMs()
         )
     }
-}
-
-@Module
-@InstallIn(SingletonComponent::class)
-abstract class StorageModule {
-
-    @Binds
-    @Singleton
-    abstract fun bindStorageRepository(repository: AndroidStorageRepository): StorageRepository
 }

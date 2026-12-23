@@ -6,8 +6,8 @@
    Screens talk to ViewModels; ViewModels talk to domain repository
    interfaces; data modules implement those interfaces.
 2. **Repository interfaces live in `domain`; implementations live in
-   `data:*`.** Hilt binds them at the module boundary (`@Binds` in each
-   data module).
+   `data:*`** (plain `@Inject` constructors). Interface bindings are
+   declared once in the `:app` composition root (`app/di/DataBindingModules.kt`).
 3. **Domain entities are separated from persistence entities.**
    `core:model` types (`TelemetryValue<T>`, `TelemetrySnapshot`, …) are the
    only types UI/domain code sees. Room entities (`SnapshotEntity`) and
@@ -139,8 +139,10 @@ Home cards (it is a detail screen, not a sixth tab).
 ## Dependency injection
 
 Hilt (Gradle plugin + KSP compiler, per the documented KSP setup). The
-plugin is applied in `:app` and in every library/feature module that
-contains Hilt annotations (`@Binds` modules, `@Provides`, `@HiltViewModel`);
-all such modules also carry `hilt-android` + `ksp(hilt-compiler)`.
+plugin is applied in `:app` (the composition root, which also hosts all
+`@Module`/`@Binds` repository bindings in `app/di/`) and in `feature:*`
+modules (for `@HiltViewModel` factories). `data:*` and `core:database`
+modules expose plain `@Inject` constructors and carry no Hilt processing,
+keeping exactly one aggregating Hilt point.
 `TimeProvider` (injectable clock) is provided in `:app` so collectors and
 repositories are deterministically testable.

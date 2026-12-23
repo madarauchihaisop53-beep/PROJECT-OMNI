@@ -9,10 +9,6 @@ import com.omni.domain.MemoryRepository
 import com.omni.domain.SnapshotRepository
 import com.omni.domain.StorageRepository
 import com.omni.domain.TelemetrySanitizer
-import dagger.Binds
-import dagger.Module
-import dagger.hilt.InstallIn
-import dagger.hilt.android.components.SingletonComponent
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
@@ -77,15 +73,4 @@ class SnapshotRepositoryImpl @Inject constructor(
             snapshotDao.latest(boundedLimit).map { SnapshotMapper.fromEntity(it) }
         }
     }
-}
-
-@Module
-@InstallIn(SingletonComponent::class)
-abstract class SnapshotModule {
-
-    @Binds
-    @Singleton
-    abstract fun bindSnapshotRepository(
-        repository: SnapshotRepositoryImpl
-    ): SnapshotRepository
 }
