@@ -5,11 +5,11 @@ import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.migration.Migration
-import com.google.dagger.Module
-import com.google.dagger.Provides
-import com.google.dagger.hilt.InstallIn
-import com.google.dagger.hilt.android.qualifiers.ApplicationContext
-import com.google.dagger.hilt.components.SingletonComponent
+import dagger.Module
+import dagger.Provides
+import dagger.hilt.InstallIn
+import dagger.hilt.android.qualifiers.ApplicationContext
+import dagger.hilt.components.SingletonComponent
 import javax.inject.Singleton
 
 /**

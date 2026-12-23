@@ -53,13 +53,10 @@ jobs:
           java -version
           ./gradlew --version
 
-      - name: Clear artifact transform cache
-        run: rm -rf ~/.gradle/caches/transforms-*
-
       - name: Resolve dependencies and assemble debug APK
         run: |
           set -o pipefail
-          ./gradlew :app:assembleDebug --no-build-cache -Pkotlin.incremental=false --stacktrace 2>&1 | tee /tmp/assemble.log
+          ./gradlew :app:assembleDebug --stacktrace 2>&1 | tee /tmp/assemble.log
 
       - name: Run JVM unit tests (all modules)
         run: |
