@@ -8,7 +8,11 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  # contents: write is required only by the temporary diagnostics step
+  # below, which commits the failing build log back to this branch so it
+  # can be read in environments where Actions log/artifact hosts are
+  # unreachable. The step is removed once the build is green.
+  contents: write
 
 concurrency:
   group: android-${{ github.ref }}
@@ -50,10 +54,14 @@ jobs:
           ./gradlew --version
 
       - name: Resolve dependencies and assemble debug APK
-        run: ./gradlew :app:assembleDebug --stacktrace
+        run: |
+          set -o pipefail
+          ./gradlew :app:assembleDebug --stacktrace 2>&1 | tee /tmp/assemble.log
 
       - name: Run JVM unit tests (all modules)
-        run: ./gradlew testDebugUnitTest test --continue --stacktrace
+        run: |
+          set -o pipefail
+          ./gradlew testDebugUnitTest test --continue --stacktrace 2>&1 | tee /tmp/tests.log
 
       - name: Android Lint (report; non-blocking in Phase 1)
         # Lint findings are uploaded as an artifact for review. They do not
@@ -61,6 +69,27 @@ jobs:
         # unit tests + assembly above are the blocking gates.
         continue-on-error: true
         run: ./gradlew :app:lintDebug --stacktrace
+
+      - name: Publish build diagnostics to branch (temporary)
+        if: failure()
+        run: |
+          mkdir -p ci-diagnostics
+          {
+            echo "Workflow run: ${GITHUB_RUN_ID} for ${GITHUB_SHA} on ${GITHUB_REF_NAME}"
+            echo "===== ASSEMBLE LOG (tail) ====="
+            tail -n 800 /tmp/assemble.log 2>/dev/null || echo "(no assemble log)"
+            echo "===== TEST LOG (tail) ====="
+            tail -n 800 /tmp/tests.log 2>/dev/null || echo "(no test log)"
+          } > ci-diagnostics/latest.log
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ci-diagnostics/latest.log
+          if git diff --cached --quiet; then
+            echo "No diagnostics changes to commit."
+            exit 0
+          fi
+          git commit -m "ci: publish build diagnostics [skip ci]"
+          git push origin HEAD:${GITHUB_REF_NAME}
 
       - name: Upload debug APK
         if: success()

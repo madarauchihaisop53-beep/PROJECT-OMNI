@@ -118,30 +118,6 @@ object SnapshotMapper {
             }
         }
 
-        inline fun <reified E : Enum<E>> restoredEnum(
-            storedName: String?,
-            availabilityName: String,
-            source: MeasurementSource
-        ): TelemetryValue<E> {
-            val parsed: E? = storedName?.let { runCatching { enumValueOf<E>(it) }.getOrNull() }
-            val availability = parseAvailability(availabilityName)
-            return if (parsed != null && availability == Availability.AVAILABLE) {
-                TelemetryValue.available(parsed, source, ts)
-            } else {
-                TelemetryValue(
-                    value = null,
-                    availability = if (availability == Availability.FAILED) {
-                        Availability.FAILED
-                    } else {
-                        Availability.UNKNOWN
-                    },
-                    source = source,
-                    timestampEpochMs = ts,
-                    note = "Restored from local history"
-                )
-            }
-        }
-
         // Device strings were only stored when AVAILABLE.
         fun text(value: String?, source: MeasurementSource): TelemetryValue<String> =
             if (value != null) {
@@ -201,7 +177,7 @@ object SnapshotMapper {
             usedBytes = restored(entity.memoryUsedBytes, entity.memoryAvailability, calculated, "bytes"),
             usedPercent = restored(entity.memoryUsedPercent, entity.memoryAvailability, calculated, "%"),
             lowMemoryFlag = restored(entity.memoryLowFlag, entity.memoryAvailability, actMgr),
-            pressure = restoredEnum<MemoryPressure>(entity.memoryPressure, entity.memoryAvailability, calculated),
+            pressure = restoredEnum<MemoryPressure>(ts, entity.memoryPressure, entity.memoryAvailability, calculated),
             ownAppPssBytes = restored(
                 entity.ownAppPssBytes, entity.ownAppPssAvailability,
                 MeasurementSource.PROCESS_MEMORY_INFO, "bytes"
@@ -220,9 +196,9 @@ object SnapshotMapper {
         val batteryBroadcast = MeasurementSource.BATTERY_STICKY_BROADCAST
         val battery = BatteryTelemetry(
             percent = restored(entity.batteryPercent, entity.batteryAvailability, batteryBroadcast, "%"),
-            status = restoredEnum<BatteryStatus>(entity.batteryStatus, entity.batteryAvailability, batteryBroadcast),
+            status = restoredEnum<BatteryStatus>(ts, entity.batteryStatus, entity.batteryAvailability, batteryBroadcast),
             chargingSource = restoredEnum<ChargingSource>(
-                entity.batteryChargingSource, entity.batteryAvailability, batteryBroadcast
+                ts, entity.batteryChargingSource, entity.batteryAvailability, batteryBroadcast
             ),
             pluggedIn = restored(entity.batteryPluggedIn, entity.batteryAvailability, batteryBroadcast),
             temperatureCelsius = restored(
@@ -233,7 +209,7 @@ object SnapshotMapper {
             ),
             technology = text(entity.batteryTechnology, batteryBroadcast),
             healthReport = restoredEnum<BatteryHealthReport>(
-                entity.batteryHealthReport, entity.batteryAvailability, batteryBroadcast
+                ts, entity.batteryHealthReport, entity.batteryAvailability, batteryBroadcast
             )
         )
 
@@ -246,6 +222,31 @@ object SnapshotMapper {
             battery = battery
         )
     }
+
+    private inline fun <reified E : Enum<E>> restoredEnum(
+    ts: Long,
+    storedName: String?,
+    availabilityName: String,
+    source: MeasurementSource
+): TelemetryValue<E> {
+    val parsed: E? = storedName?.let { runCatching { enumValueOf<E>(it) }.getOrNull() }
+    val availability = parseAvailability(availabilityName)
+    return if (parsed != null && availability == Availability.AVAILABLE) {
+        TelemetryValue.available(parsed, source, ts)
+    } else {
+        TelemetryValue(
+            value = null,
+            availability = if (availability == Availability.FAILED) {
+                Availability.FAILED
+            } else {
+                Availability.UNKNOWN
+            },
+            source = source,
+            timestampEpochMs = ts,
+            note = "Restored from local history"
+        )
+    }
+}
 
     private fun parseAvailability(name: String): Availability =
         runCatching { Availability.valueOf(name) }.getOrDefault(Availability.UNKNOWN)
