@@ -1,81 +1,80 @@
-Workflow run: 51274266260 for 8e49f60530fdae8fdeedc93b5018e727a1ff26b3 on arena/6b2a1d97-project-omni
+Workflow run: 51274663317 for 9a6ed2cb4b77296f830704551b9d39bbc439d0b9 on arena/6b2a1d97-project-omni
 ===== ASSEMBLE LOG (tail) =====
 Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :app:preBuild UP-TO-DATE
 > Task :app:preDebugBuild UP-TO-DATE
-> Task :core:model:checkKotlinGradlePluginConfigurationErrors
-> Task :core:common:checkKotlinGradlePluginConfigurationErrors
 > Task :domain:checkKotlinGradlePluginConfigurationErrors
+> Task :core:common:checkKotlinGradlePluginConfigurationErrors
+> Task :core:model:checkKotlinGradlePluginConfigurationErrors
 > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
 > Task :app:checkKotlinGradlePluginConfigurationErrors
 > Task :core:database:preBuild UP-TO-DATE
 > Task :core:database:preDebugBuild UP-TO-DATE
 > Task :core:common:processResources NO-SOURCE
+> Task :core:designsystem:preBuild UP-TO-DATE
 > Task :domain:processResources NO-SOURCE
+> Task :core:designsystem:preDebugBuild UP-TO-DATE
 > Task :data:battery:preBuild UP-TO-DATE
 > Task :data:battery:preDebugBuild UP-TO-DATE
-> Task :core:designsystem:preBuild UP-TO-DATE
-> Task :core:designsystem:preDebugBuild UP-TO-DATE
-> Task :core:designsystem:writeDebugAarMetadata
-> Task :data:battery:writeDebugAarMetadata
+> Task :core:database:writeDebugAarMetadata
 > Task :data:device:preBuild UP-TO-DATE
 > Task :data:device:preDebugBuild UP-TO-DATE
-> Task :core:database:writeDebugAarMetadata
+> Task :data:battery:writeDebugAarMetadata
 > Task :data:storage:preBuild UP-TO-DATE
 > Task :data:storage:preDebugBuild UP-TO-DATE
+> Task :core:designsystem:writeDebugAarMetadata
 > Task :data:telemetry:preBuild UP-TO-DATE
 > Task :data:telemetry:preDebugBuild UP-TO-DATE
-> Task :data:storage:writeDebugAarMetadata
+> Task :data:telemetry:writeDebugAarMetadata
 > Task :feature:assistant:preBuild UP-TO-DATE
 > Task :feature:assistant:preDebugBuild UP-TO-DATE
-> Task :data:device:writeDebugAarMetadata
+> Task :data:storage:writeDebugAarMetadata
 > Task :feature:battery:preBuild UP-TO-DATE
 > Task :feature:battery:preDebugBuild UP-TO-DATE
-> Task :data:telemetry:writeDebugAarMetadata
+> Task :data:device:writeDebugAarMetadata
 > Task :feature:dashboard:preBuild UP-TO-DATE
 > Task :feature:dashboard:preDebugBuild UP-TO-DATE
 > Task :feature:assistant:writeDebugAarMetadata
 > Task :feature:device:preBuild UP-TO-DATE
 > Task :feature:device:preDebugBuild UP-TO-DATE
 > Task :feature:dashboard:writeDebugAarMetadata
+> Task :feature:battery:writeDebugAarMetadata
 > Task :feature:performance:preBuild UP-TO-DATE
 > Task :feature:performance:preDebugBuild UP-TO-DATE
-> Task :feature:battery:writeDebugAarMetadata
 > Task :feature:storage:preBuild UP-TO-DATE
 > Task :feature:storage:preDebugBuild UP-TO-DATE
 > Task :feature:device:writeDebugAarMetadata
 > Task :feature:performance:writeDebugAarMetadata
 > Task :feature:storage:writeDebugAarMetadata
-> Task :core:designsystem:generateDebugResValues
 > Task :core:database:generateDebugResValues
-> Task :app:generateDebugResValues
+> Task :core:designsystem:generateDebugResValues
 > Task :core:designsystem:generateDebugResources
 > Task :core:database:generateDebugResources
 > Task :core:database:packageDebugResources
 > Task :core:designsystem:packageDebugResources
-> Task :data:battery:generateDebugResValues
 > Task :data:device:generateDebugResValues
-> Task :data:battery:generateDebugResources
+> Task :data:battery:generateDebugResValues
 > Task :data:device:generateDebugResources
+> Task :data:battery:generateDebugResources
 > Task :data:battery:packageDebugResources
-> Task :data:device:packageDebugResources
 > Task :data:storage:generateDebugResValues
-> Task :data:telemetry:generateDebugResValues
 > Task :data:storage:generateDebugResources
+> Task :data:device:packageDebugResources
+> Task :data:telemetry:generateDebugResValues
 > Task :data:telemetry:generateDebugResources
-> Task :data:storage:packageDebugResources
+> Task :data:telemetry:packageDebugResources
 > Task :feature:assistant:generateDebugResValues
 > Task :feature:assistant:generateDebugResources
-> Task :data:telemetry:packageDebugResources
+> Task :data:storage:packageDebugResources
 > Task :feature:battery:generateDebugResValues
+> Task :feature:battery:generateDebugResources
 > Task :feature:assistant:packageDebugResources
 > Task :feature:dashboard:generateDebugResValues
-> Task :feature:battery:generateDebugResources
 > Task :feature:dashboard:generateDebugResources
 > Task :feature:battery:packageDebugResources
 > Task :feature:device:generateDebugResValues
-> Task :feature:device:generateDebugResources
 > Task :feature:dashboard:packageDebugResources
+> Task :feature:device:generateDebugResources
 > Task :feature:performance:generateDebugResValues
 > Task :feature:performance:generateDebugResources
 > Task :feature:device:packageDebugResources
@@ -85,19 +84,19 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :core:database:extractDeepLinksDebug
 > Task :feature:storage:packageDebugResources
 > Task :core:designsystem:extractDeepLinksDebug
-> Task :core:designsystem:processDebugManifest
-> Task :data:battery:extractDeepLinksDebug
 > Task :core:database:processDebugManifest
-> Task :data:device:extractDeepLinksDebug
+> Task :data:battery:extractDeepLinksDebug
 > Task :data:battery:processDebugManifest
-> Task :data:device:processDebugManifest
+> Task :data:device:extractDeepLinksDebug
+> Task :core:designsystem:processDebugManifest
 > Task :data:storage:extractDeepLinksDebug
+> Task :data:device:processDebugManifest
 > Task :data:telemetry:extractDeepLinksDebug
-> Task :data:storage:processDebugManifest
-> Task :feature:assistant:extractDeepLinksDebug
 > Task :data:telemetry:processDebugManifest
-> Task :feature:battery:extractDeepLinksDebug
+> Task :feature:assistant:extractDeepLinksDebug
+> Task :data:storage:processDebugManifest
 > Task :feature:assistant:processDebugManifest
+> Task :feature:battery:extractDeepLinksDebug
 > Task :feature:dashboard:extractDeepLinksDebug
 > Task :feature:battery:processDebugManifest
 > Task :feature:device:extractDeepLinksDebug
@@ -107,11 +106,10 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :feature:storage:extractDeepLinksDebug
 > Task :feature:performance:processDebugManifest
 > Task :feature:storage:processDebugManifest
-> Task :core:designsystem:compileDebugLibraryResources
 > Task :core:database:compileDebugLibraryResources
+> Task :core:designsystem:compileDebugLibraryResources
 > Task :core:database:parseDebugLocalResources
 > Task :core:designsystem:parseDebugLocalResources
-> Task :core:model:processResources NO-SOURCE
 > Task :core:database:generateDebugRFile
 > Task :core:designsystem:generateDebugRFile
 > Task :data:device:compileDebugLibraryResources
@@ -119,67 +117,188 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :data:device:parseDebugLocalResources
 > Task :data:battery:parseDebugLocalResources
 > Task :data:device:generateDebugRFile
-> Task :data:battery:generateDebugRFile
 > Task :data:storage:compileDebugLibraryResources
+> Task :data:battery:generateDebugRFile
 > Task :data:telemetry:compileDebugLibraryResources
-> Task :data:telemetry:parseDebugLocalResources
 > Task :data:storage:parseDebugLocalResources
-> Task :data:telemetry:generateDebugRFile
 > Task :data:storage:generateDebugRFile
+> Task :data:telemetry:parseDebugLocalResources
 > Task :feature:assistant:compileDebugLibraryResources
 > Task :feature:assistant:parseDebugLocalResources
-> Task :feature:battery:compileDebugLibraryResources
-> Task :feature:battery:parseDebugLocalResources
+> Task :data:telemetry:generateDebugRFile
 > Task :feature:assistant:generateDebugRFile
-> Task :feature:battery:generateDebugRFile
+> Task :feature:battery:compileDebugLibraryResources
 > Task :feature:dashboard:compileDebugLibraryResources
-> Task :feature:device:compileDebugLibraryResources
-> Task :feature:device:parseDebugLocalResources
+> Task :feature:battery:parseDebugLocalResources
 > Task :feature:dashboard:parseDebugLocalResources
-> Task :feature:device:generateDebugRFile
-> Task :feature:performance:compileDebugLibraryResources
+> Task :feature:battery:generateDebugRFile
 > Task :feature:dashboard:generateDebugRFile
-> Task :feature:storage:compileDebugLibraryResources
+> Task :feature:device:compileDebugLibraryResources
+> Task :feature:performance:compileDebugLibraryResources
 > Task :feature:performance:parseDebugLocalResources
+> Task :feature:device:parseDebugLocalResources
 > Task :feature:performance:generateDebugRFile
-> Task :core:database:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:storage:compileDebugLibraryResources
 > Task :feature:storage:parseDebugLocalResources
+> Task :feature:device:generateDebugRFile
+> Task :core:database:checkKotlinGradlePluginConfigurationErrors
 > Task :feature:storage:generateDebugRFile
 > Task :core:designsystem:checkKotlinGradlePluginConfigurationErrors
 > Task :core:designsystem:javaPreCompileDebug
 > Task :data:battery:checkKotlinGradlePluginConfigurationErrors
+> Task :data:battery:javaPreCompileDebug
+> Task :core:model:processResources NO-SOURCE
+> Task :data:device:checkKotlinGradlePluginConfigurationErrors
+> Task :data:device:javaPreCompileDebug
+> Task :data:storage:checkKotlinGradlePluginConfigurationErrors
+> Task :data:storage:javaPreCompileDebug
+> Task :data:telemetry:checkKotlinGradlePluginConfigurationErrors
+> Task :data:telemetry:javaPreCompileDebug
+> Task :feature:assistant:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:assistant:javaPreCompileDebug
+> Task :feature:battery:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:battery:javaPreCompileDebug
+> Task :feature:dashboard:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:dashboard:javaPreCompileDebug
+> Task :feature:device:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:device:javaPreCompileDebug
+> Task :feature:performance:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:performance:javaPreCompileDebug
+> Task :feature:storage:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:storage:javaPreCompileDebug
+> Task :core:designsystem:mergeDebugShaders
+> Task :core:designsystem:compileDebugShaders NO-SOURCE
+> Task :core:designsystem:generateDebugAssets UP-TO-DATE
+> Task :core:designsystem:packageDebugAssets
+> Task :data:battery:mergeDebugShaders
+> Task :data:battery:compileDebugShaders NO-SOURCE
+> Task :data:battery:generateDebugAssets UP-TO-DATE
+> Task :data:battery:packageDebugAssets
+> Task :data:device:mergeDebugShaders
+> Task :data:device:compileDebugShaders NO-SOURCE
+> Task :data:device:generateDebugAssets UP-TO-DATE
+> Task :data:device:packageDebugAssets
+> Task :data:storage:mergeDebugShaders
+> Task :data:storage:compileDebugShaders NO-SOURCE
+> Task :data:storage:generateDebugAssets UP-TO-DATE
+> Task :data:storage:packageDebugAssets
+> Task :data:telemetry:mergeDebugShaders
+> Task :data:telemetry:compileDebugShaders NO-SOURCE
+> Task :data:telemetry:generateDebugAssets UP-TO-DATE
+> Task :data:telemetry:packageDebugAssets
+> Task :feature:assistant:mergeDebugShaders
+> Task :feature:assistant:compileDebugShaders NO-SOURCE
+> Task :feature:assistant:generateDebugAssets UP-TO-DATE
+> Task :feature:assistant:packageDebugAssets
+> Task :feature:battery:mergeDebugShaders
+> Task :feature:battery:compileDebugShaders NO-SOURCE
+> Task :feature:battery:generateDebugAssets UP-TO-DATE
+> Task :feature:battery:packageDebugAssets
+> Task :feature:dashboard:mergeDebugShaders
+> Task :feature:dashboard:compileDebugShaders NO-SOURCE
+> Task :feature:dashboard:generateDebugAssets UP-TO-DATE
+> Task :feature:dashboard:packageDebugAssets
+> Task :feature:device:mergeDebugShaders
+> Task :feature:device:compileDebugShaders NO-SOURCE
+> Task :feature:device:generateDebugAssets UP-TO-DATE
+> Task :feature:device:packageDebugAssets
+> Task :feature:performance:mergeDebugShaders
+> Task :feature:performance:compileDebugShaders NO-SOURCE
+> Task :feature:performance:generateDebugAssets UP-TO-DATE
+> Task :feature:performance:packageDebugAssets
+> Task :feature:storage:mergeDebugShaders
+> Task :feature:storage:compileDebugShaders NO-SOURCE
+> Task :feature:storage:generateDebugAssets UP-TO-DATE
+> Task :feature:storage:packageDebugAssets
+> Task :core:designsystem:mergeDebugJniLibFolders
+> Task :core:designsystem:mergeDebugNativeLibs NO-SOURCE
+> Task :core:designsystem:copyDebugJniLibsProjectOnly
+> Task :data:battery:mergeDebugJniLibFolders
+> Task :data:battery:mergeDebugNativeLibs NO-SOURCE
+> Task :data:battery:copyDebugJniLibsProjectOnly
+> Task :data:device:mergeDebugJniLibFolders
+> Task :data:device:mergeDebugNativeLibs NO-SOURCE
+> Task :data:device:copyDebugJniLibsProjectOnly
+> Task :data:storage:mergeDebugJniLibFolders
+> Task :data:storage:mergeDebugNativeLibs NO-SOURCE
+> Task :data:storage:copyDebugJniLibsProjectOnly
+> Task :data:telemetry:mergeDebugJniLibFolders
+> Task :data:telemetry:mergeDebugNativeLibs NO-SOURCE
+> Task :data:telemetry:copyDebugJniLibsProjectOnly
+> Task :feature:assistant:mergeDebugJniLibFolders
+> Task :feature:assistant:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:assistant:copyDebugJniLibsProjectOnly
+> Task :feature:battery:mergeDebugJniLibFolders
+> Task :feature:battery:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:battery:copyDebugJniLibsProjectOnly
+> Task :feature:dashboard:mergeDebugJniLibFolders
+> Task :feature:dashboard:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:dashboard:copyDebugJniLibsProjectOnly
+> Task :feature:device:mergeDebugJniLibFolders
+> Task :feature:device:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:device:copyDebugJniLibsProjectOnly
+> Task :feature:performance:mergeDebugJniLibFolders
+> Task :feature:performance:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:performance:copyDebugJniLibsProjectOnly
+> Task :feature:storage:mergeDebugJniLibFolders
+> Task :feature:storage:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:storage:copyDebugJniLibsProjectOnly
+> Task :app:generateDebugResValues
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:parseDebugLocalResources
 > Task :core:model:compileKotlin
 > Task :core:model:compileJava NO-SOURCE
 > Task :core:model:classes UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
 > Task :core:model:jar
-> Task :data:battery:javaPreCompileDebug
+> Task :app:mergeDebugResources
+> Task :core:database:javaPreCompileDebug
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
+> Task :app:javaPreCompileDebug
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :core:database:mergeDebugShaders
+> Task :core:database:compileDebugShaders NO-SOURCE
+> Task :core:database:generateDebugAssets UP-TO-DATE
+> Task :core:database:packageDebugAssets
 > Task :core:common:compileKotlin
 > Task :core:common:compileJava NO-SOURCE
 > Task :core:common:classes UP-TO-DATE
 > Task :core:common:jar
-> Task :domain:compileKotlin
-> Task :domain:compileJava NO-SOURCE
-> Task :domain:classes UP-TO-DATE
-> Task :domain:jar
-> Task :app:checkDebugAarMetadata
-> Task :app:mapDebugSourceSetPaths
-> Task :app:generateDebugResources
-
-> Task :data:battery:kspDebugKotlin
-e: [ksp] [Hilt] @InstallIn, 'value' class is invalid or missing: @dagger.hilt.InstallIn({})
-[1;31m[Hilt] Processing did not complete. See error above for details.[0m - dagger.hilt.InstallIn
-e: Error occurred in KSP, check log for detail
-
-> Task :data:battery:kspDebugKotlin FAILED
-> Task :app:mergeDebugResources
 > Task :core:database:kspDebugKotlin
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+
+> Task :core:database:compileDebugKotlin
+e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:8:12 Unresolved reference: google
+e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:9:12 Unresolved reference: google
+e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:10:12 Unresolved reference: google
+e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:11:12 Unresolved reference: google
+e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:12:12 Unresolved reference: google
+e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:49:2 Unresolved reference: Module
+e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:50:2 Unresolved reference: InstallIn
+e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:50:12 Unresolved reference: SingletonComponent
+e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:53:6 Unresolved reference: Provides
+e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:55:26 Unresolved reference: ApplicationContext
+e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:64:6 Unresolved reference: Provides
+
+> Task :core:database:compileDebugKotlin FAILED
+> Task :domain:compileKotlin
 > Task :core:designsystem:compileDebugKotlin
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1798010244353.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1798010393407.json
 
 FAILURE: Build failed with an exception.
 
 * What went wrong:
-Execution failed for task ':data:battery:kspDebugKotlin'.
+Execution failed for task ':core:database:compileDebugKotlin'.
 > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
    > Compilation error. See log for more details
 
@@ -189,7 +308,7 @@ Execution failed for task ':data:battery:kspDebugKotlin'.
 > Get more help at https://help.gradle.org.
 
 * Exception is:
-org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':data:battery:kspDebugKotlin'.
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':core:database:compileDebugKotlin'.
 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:130)
 	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:282)
 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:128)
@@ -220,6 +339,36 @@ org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':data:ba
 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:116)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
+	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:44)
+	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:264)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:128)
+	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
 Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
@@ -347,6 +496,36 @@ Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionExcept
 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:116)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
+	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:44)
+	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:264)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:128)
+	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
 Caused by: org.jetbrains.kotlin.gradle.tasks.CompilationErrorException: Compilation error. See log for more details
@@ -383,8 +562,8 @@ Caused by: org.jetbrains.kotlin.gradle.tasks.CompilationErrorException: Compilat
 	... 2 more
 
 
-BUILD FAILED in 1m 13s
-131 actionable tasks: 131 executed
+BUILD FAILED in 1m 42s
+207 actionable tasks: 207 executed
 ===== TEST LOG (tail) =====
 (no test log)
 ===== DEPENDENCY TREES (debugCompileClasspath) =====
@@ -604,9 +783,9 @@ debugCompileClasspath - Compile classpath for /debug.
 (*) - Indicates repeated occurrences of a transitive dependency subtree. Gradle expands transitive dependency subtrees only once per project; repeat occurrences only display the root of the subtree, followed by this annotation.
 
 A web-based, searchable dependency report is available by adding the --scan option.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_7-1798010314989.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_7-1798010490535.json
 
-BUILD SUCCESSFUL in 1s
+BUILD SUCCESSFUL in 2s
 1 actionable task: 1 executed
 
 > Task :data:battery:dependencies
@@ -793,7 +972,7 @@ debugCompileClasspath - Compile classpath for /debug.
 (*) - Indicates repeated occurrences of a transitive dependency subtree. Gradle expands transitive dependency subtrees only once per project; repeat occurrences only display the root of the subtree, followed by this annotation.
 
 A web-based, searchable dependency report is available by adding the --scan option.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_7-1798010316537.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_7-1798010492792.json
 
 BUILD SUCCESSFUL in 1s
 1 actionable task: 1 executed
@@ -887,15 +1066,15 @@ Transforming core-lambda-stubs.jar with ClasspathEntrySnapshotTransform
 Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JVM, reportCategories=[0, 3], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[]), areFileChangesKnown=false, modifiedFiles=null, deletedFiles=null, classpathChanges=NotAvailableForNonIncrementalRun, workingDir=/home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/kotlin/compileDebugKotlin/cacheable, multiModuleICSettings=MultiModuleICSettings(buildHistoryFile=/home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/kotlin/compileDebugKotlin/local-state/build-history.bin, useModuleDetection=true), usePreciseJavaTracking=true, outputFiles=[/home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/tmp/kotlin-classes/debug, /home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/kotlin/compileDebugKotlin/cacheable, /home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/kotlin/compileDebugKotlin/local-state])
 ===== JAR INTEGRITY =====
 --- dagger-2.51.1.jar: /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar
--rw-r--r-- 1 runner runner 45521 Dec 23 07:18 /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar
+-rw-r--r-- 1 runner runner 45521 Dec 23 07:21 /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar
 Archive:  /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar
     73593                     76 files
 --- hilt-core-2.51.1.jar: /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar
--rw-r--r-- 1 runner runner 17743 Dec 23 07:18 /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar
+-rw-r--r-- 1 runner runner 17743 Dec 23 07:21 /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar
 Archive:  /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar
     16366                     47 files
 --- hilt-android aar: /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android/2.51.1/6fa933e0455104ea941d926d24b9ab7c6ef49394/hilt-android-2.51.1.aar
--rw-r--r-- 1 runner runner 82882 Dec 23 07:18 /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android/2.51.1/6fa933e0455104ea941d926d24b9ab7c6ef49394/hilt-android-2.51.1.aar
+-rw-r--r-- 1 runner runner 82882 Dec 23 07:21 /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android/2.51.1/6fa933e0455104ea941d926d24b9ab7c6ef49394/hilt-android-2.51.1.aar
 Archive:  /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android/2.51.1/6fa933e0455104ea941d926d24b9ab7c6ef49394/hilt-android-2.51.1.aar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
@@ -905,6 +1084,218 @@ Archive:  /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt
       608  2024-02-26 19:42   proguard.txt
 ---------                     -------
    119570                     4 files
+===== FULL JAR LISTINGS =====
+--- dagger-2.51.1.jar /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar
+48cb41ae824574a5c5f961e45c833650bf19c956  /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar
+Archive:  /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+      510  2010-01-01 00:00   dagger/multibindings/StringKey.class
+      434  2010-01-01 00:00   dagger/multibindings/Multibinds.class
+      489  2010-01-01 00:00   dagger/multibindings/LongKey.class
+      560  2010-01-01 00:00   dagger/multibindings/LazyClassKey.class
+      428  2010-01-01 00:00   dagger/multibindings/IntoSet.class
+      428  2010-01-01 00:00   dagger/multibindings/IntoMap.class
+      487  2010-01-01 00:00   dagger/multibindings/IntKey.class
+      444  2010-01-01 00:00   dagger/multibindings/ElementsIntoSet.class
+      552  2010-01-01 00:00   dagger/multibindings/ClassKey.class
+        0  2010-01-01 00:00   dagger/multibindings/
+     2203  2010-01-01 00:00   dagger/internal/SingleCheck.class
+     3817  2010-01-01 00:00   dagger/internal/SetFactory.class
+     3566  2010-01-01 00:00   dagger/internal/SetFactory$Builder.class
+      210  2010-01-01 00:00   dagger/internal/SetFactory$1.class
+     2504  2010-01-01 00:00   dagger/internal/SetBuilder.class
+      454  2010-01-01 00:00   dagger/internal/ScopeMetadata.class
+      460  2010-01-01 00:00   dagger/internal/QualifierMetadata.class
+      852  2010-01-01 00:00   dagger/internal/Providers.class
+      801  2010-01-01 00:00   dagger/internal/Providers$1.class
+     2187  2010-01-01 00:00   dagger/internal/ProviderOfLazy.class
+      233  2010-01-01 00:00   dagger/internal/Provider.class
+     2848  2010-01-01 00:00   dagger/internal/Preconditions.class
+      648  2010-01-01 00:00   dagger/internal/MembersInjectors.class
+     1567  2010-01-01 00:00   dagger/internal/MembersInjectors$NoOpMembersInjector.class
+     1784  2010-01-01 00:00   dagger/internal/MapProviderFactory.class
+     3675  2010-01-01 00:00   dagger/internal/MapProviderFactory$Builder.class
+     2521  2010-01-01 00:00   dagger/internal/MapProviderFactory$Builder$1.class
+      234  2010-01-01 00:00   dagger/internal/MapProviderFactory$1.class
+     3005  2010-01-01 00:00   dagger/internal/MapFactory.class
+     3235  2010-01-01 00:00   dagger/internal/MapFactory$Builder.class
+      210  2010-01-01 00:00   dagger/internal/MapFactory$1.class
+     1919  2010-01-01 00:00   dagger/internal/MapBuilder.class
+     3691  2010-01-01 00:00   dagger/internal/LazyClassKeyMap.class
+     1492  2010-01-01 00:00   dagger/internal/LazyClassKeyMap$Factory.class
+      432  2010-01-01 00:00   dagger/internal/KeepFieldType.class
+     1691  2010-01-01 00:00   dagger/internal/InstanceFactory.class
+      442  2010-01-01 00:00   dagger/internal/InjectedFieldSignature.class
+      445  2010-01-01 00:00   dagger/internal/IdentifierNameString.class
+      166  2010-01-01 00:00   dagger/internal/GwtIncompatible.class
+      237  2010-01-01 00:00   dagger/internal/Factory.class
+     3567  2010-01-01 00:00   dagger/internal/DoubleCheck.class
+     2805  2010-01-01 00:00   dagger/internal/DelegateFactory.class
+      435  2010-01-01 00:00   dagger/internal/DaggerGenerated.class
+     1815  2010-01-01 00:00   dagger/internal/DaggerCollections.class
+      391  2010-01-01 00:00   dagger/internal/ComponentDefinitionType.class
+      324  2010-01-01 00:00   dagger/internal/Beta.class
+     1312  2010-01-01 00:00   dagger/internal/AbstractMapFactory.class
+     2522  2010-01-01 00:00   dagger/internal/AbstractMapFactory$Builder.class
+        0  2010-01-01 00:00   dagger/internal/
+      442  2010-01-01 00:00   dagger/assisted/AssistedInject.class
+      437  2010-01-01 00:00   dagger/assisted/AssistedFactory.class
+      491  2010-01-01 00:00   dagger/assisted/Assisted.class
+        0  2010-01-01 00:00   dagger/assisted/
+      663  2010-01-01 00:00   dagger/Subcomponent.class
+      496  2010-01-01 00:00   dagger/Subcomponent$Factory.class
+      496  2010-01-01 00:00   dagger/Subcomponent$Builder.class
+      351  2010-01-01 00:00   dagger/Reusable.class
+      416  2010-01-01 00:00   dagger/Provides.class
+      568  2010-01-01 00:00   dagger/Module.class
+      246  2010-01-01 00:00   dagger/MembersInjector.class
+      483  2010-01-01 00:00   dagger/MapKey.class
+      212  2010-01-01 00:00   dagger/Lazy.class
+      691  2010-01-01 00:00   dagger/Component.class
+      487  2010-01-01 00:00   dagger/Component$Factory.class
+      487  2010-01-01 00:00   dagger/Component$Builder.class
+      430  2010-01-01 00:00   dagger/BindsOptionalOf.class
+      443  2010-01-01 00:00   dagger/BindsInstance.class
+      410  2010-01-01 00:00   dagger/Binds.class
+        0  2010-01-01 00:00   dagger/
+       98  2024-03-29 00:51   META-INF/MANIFEST.MF
+        0  2024-03-29 00:51   META-INF/com.android.tools/
+        0  2024-03-29 00:51   META-INF/com.android.tools/r8/
+      103  2024-03-29 00:51   META-INF/com.android.tools/r8/r8.pro
+        0  2024-03-29 00:51   META-INF/com.android.tools/proguard/
+      104  2024-03-29 00:51   META-INF/com.android.tools/proguard/proguard.pro
+        7  2024-03-29 00:51   META-INF/com.google.dagger_dagger.version
+---------                     -------
+    73593                     76 files
+--- hilt-core-2.51.1.jar /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar
+ea893fd757e1c12c960441c1a9056b13bf07d8f1  /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar
+Archive:  /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+      594  2010-01-01 00:00   dagger/hilt/processor/internal/generatesrootinput/codegen/dagger_hilt_migration_AliasOf.class
+      562  2010-01-01 00:00   dagger/hilt/processor/internal/generatesrootinput/codegen/dagger_hilt_InstallIn.class
+      566  2010-01-01 00:00   dagger/hilt/processor/internal/generatesrootinput/codegen/dagger_hilt_EntryPoint.class
+      733  2010-01-01 00:00   dagger/hilt/processor/internal/generatesrootinput/codegen/dagger_hilt_DefineComponent_Builder.class
+      586  2010-01-01 00:00   dagger/hilt/processor/internal/generatesrootinput/codegen/dagger_hilt_DefineComponent.class
+        0  2024-02-20 21:58   dagger/hilt/processor/internal/generatesrootinput/codegen/
+        0  2010-01-01 00:00   dagger/hilt/processor/internal/generatesrootinput/
+      628  2010-01-01 00:00   dagger/hilt/processor/internal/definecomponent/codegen/_dagger_hilt_components_SingletonComponent.class
+        0  2010-01-01 00:00   dagger/hilt/processor/internal/definecomponent/codegen/
+        0  2010-01-01 00:00   dagger/hilt/processor/internal/definecomponent/
+      574  2010-01-01 00:00   dagger/hilt/processor/internal/aggregateddeps/AggregatedDeps.class
+        0  2010-01-01 00:00   dagger/hilt/processor/internal/aggregateddeps/
+        0  2024-02-20 21:58   dagger/hilt/processor/internal/
+        0  2010-01-01 00:00   dagger/hilt/processor/
+      208  2010-01-01 00:00   dagger/hilt/package-info.class
+      184  2010-01-01 00:00   dagger/hilt/migration/DisableInstallInCheck.class
+      583  2010-01-01 00:00   dagger/hilt/migration/AliasOf.class
+        0  2024-02-20 21:58   dagger/hilt/migration/
+      561  2010-01-01 00:00   dagger/hilt/internal/generatesrootinput/GeneratesRootInputPropagatedData.class
+        0  2010-01-01 00:00   dagger/hilt/internal/generatesrootinput/
+      368  2010-01-01 00:00   dagger/hilt/internal/definecomponent/DefineComponentNoParent.class
+      532  2010-01-01 00:00   dagger/hilt/internal/definecomponent/DefineComponentClasses.class
+        0  2010-01-01 00:00   dagger/hilt/internal/definecomponent/
+      658  2010-01-01 00:00   dagger/hilt/internal/aliasof/AliasOfPropagatedData.class
+        0  2010-01-01 00:00   dagger/hilt/internal/aliasof/
+      537  2010-01-01 00:00   dagger/hilt/internal/UnsafeCasts.class
+      193  2010-01-01 00:00   dagger/hilt/internal/TestSingletonComponent.class
+     1580  2010-01-01 00:00   dagger/hilt/internal/Preconditions.class
+      471  2010-01-01 00:00   dagger/hilt/internal/GeneratedComponentManagerHolder.class
+      283  2010-01-01 00:00   dagger/hilt/internal/GeneratedComponentManager.class
+      138  2010-01-01 00:00   dagger/hilt/internal/GeneratedComponent.class
+        0  2024-02-20 21:58   dagger/hilt/internal/
+      281  2010-01-01 00:00   dagger/hilt/components/SingletonComponent.class
+        0  2010-01-01 00:00   dagger/hilt/components/
+      267  2010-01-01 00:00   dagger/hilt/codegen/OriginatingElement.class
+        0  2010-01-01 00:00   dagger/hilt/codegen/
+      533  2010-01-01 00:00   dagger/hilt/InstallIn.class
+      408  2010-01-01 00:00   dagger/hilt/GeneratesRootInput.class
+     2528  2010-01-01 00:00   dagger/hilt/EntryPoints.class
+      458  2010-01-01 00:00   dagger/hilt/EntryPoint.class
+      728  2010-01-01 00:00   dagger/hilt/DefineComponent.class
+      550  2010-01-01 00:00   dagger/hilt/DefineComponent$Builder.class
+        0  2024-02-20 21:58   dagger/hilt/
+        0  2010-01-01 00:00   dagger/
+       67  2024-02-20 21:58   META-INF/MANIFEST.MF
+        0  2024-02-20 21:58   META-INF/
+        7  2024-03-29 00:53   META-INF/com.google.dagger_hilt-core.version
+---------                     -------
+    16366                     47 files
+--- room-common-2.6.1.jar /home/runner/.gradle/caches/modules-2/files-2.1/androidx.room/room-common/2.6.1/ff1b9580850a9b7eef56554e356628d225785265/room-common-2.6.1.jar
+ff1b9580850a9b7eef56554e356628d225785265  /home/runner/.gradle/caches/modules-2/files-2.1/androidx.room/room-common/2.6.1/ff1b9580850a9b7eef56554e356628d225785265/room-common-2.6.1.jar
+Archive:  /home/runner/.gradle/caches/modules-2/files-2.1/androidx.room/room-common/2.6.1/ff1b9580850a9b7eef56554e356628d225785265/room-common-2.6.1.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  1980-02-01 00:00   META-INF/
+       25  1980-02-01 00:00   META-INF/MANIFEST.MF
+       24  1980-02-01 00:00   META-INF/room-common.kotlin_module
+        0  1980-02-01 00:00   androidx/
+        0  1980-02-01 00:00   androidx/room/
+     1636  1980-02-01 00:00   androidx/room/AmbiguousColumnResolver$Match.class
+     2844  1980-02-01 00:00   androidx/room/AmbiguousColumnResolver$ResultColumn.class
+     5424  1980-02-01 00:00   androidx/room/AmbiguousColumnResolver$Solution$Companion.class
+     3000  1980-02-01 00:00   androidx/room/AmbiguousColumnResolver$Solution.class
+     5324  1980-02-01 00:00   androidx/room/AmbiguousColumnResolver$resolve$1$1.class
+     3517  1980-02-01 00:00   androidx/room/AmbiguousColumnResolver$resolve$1$2.class
+     2665  1980-02-01 00:00   androidx/room/AmbiguousColumnResolver$resolve$4.class
+    13489  1980-02-01 00:00   androidx/room/AmbiguousColumnResolver.class
+     1094  1980-02-01 00:00   androidx/room/AutoMigration.class
+     1555  1980-02-01 00:00   androidx/room/BuiltInTypeConverters$State.class
+     1118  1980-02-01 00:00   androidx/room/BuiltInTypeConverters.class
+      755  1980-02-01 00:00   androidx/room/ColumnInfo$Collate.class
+     1622  1980-02-01 00:00   androidx/room/ColumnInfo$Companion.class
+      700  1980-02-01 00:00   androidx/room/ColumnInfo$SQLiteTypeAffinity.class
+     2305  1980-02-01 00:00   androidx/room/ColumnInfo.class
+      748  1980-02-01 00:00   androidx/room/Dao.class
+     1367  1980-02-01 00:00   androidx/room/Database.class
+      938  1980-02-01 00:00   androidx/room/DatabaseView.class
+      982  1980-02-01 00:00   androidx/room/Delete.class
+     1006  1980-02-01 00:00   androidx/room/DeleteColumn$Entries.class
+     1081  1980-02-01 00:00   androidx/room/DeleteColumn.class
+     1000  1980-02-01 00:00   androidx/room/DeleteTable$Entries.class
+     1026  1980-02-01 00:00   androidx/room/DeleteTable.class
+      907  1980-02-01 00:00   androidx/room/Embedded.class
+     1430  1980-02-01 00:00   androidx/room/Entity.class
+      664  1980-02-01 00:00   androidx/room/ForeignKey$Action.class
+      971  1980-02-01 00:00   androidx/room/ForeignKey$Companion.class
+     1854  1980-02-01 00:00   androidx/room/ForeignKey.class
+     1077  1980-02-01 00:00   androidx/room/Fts3.class
+     1965  1980-02-01 00:00   androidx/room/Fts4.class
+     1425  1980-02-01 00:00   androidx/room/FtsOptions$MatchInfo.class
+     1396  1980-02-01 00:00   androidx/room/FtsOptions$Order.class
+     1234  1980-02-01 00:00   androidx/room/FtsOptions.class
+      835  1980-02-01 00:00   androidx/room/Ignore.class
+     1356  1980-02-01 00:00   androidx/room/Index$Order.class
+     1161  1980-02-01 00:00   androidx/room/Index.class
+     1148  1980-02-01 00:00   androidx/room/Insert.class
+     1003  1980-02-01 00:00   androidx/room/Junction.class
+      943  1980-02-01 00:00   androidx/room/MapColumn.class
+     1157  1980-02-01 00:00   androidx/room/MapInfo.class
+     1283  1980-02-01 00:00   androidx/room/OnConflictStrategy$Companion.class
+     1142  1980-02-01 00:00   androidx/room/OnConflictStrategy.class
+      902  1980-02-01 00:00   androidx/room/PrimaryKey.class
+      814  1980-02-01 00:00   androidx/room/ProvidedAutoMigrationSpec.class
+      802  1980-02-01 00:00   androidx/room/ProvidedTypeConverter.class
+      863  1980-02-01 00:00   androidx/room/Query.class
+      998  1980-02-01 00:00   androidx/room/RawQuery.class
+     1395  1980-02-01 00:00   androidx/room/Relation.class
+     1006  1980-02-01 00:00   androidx/room/RenameColumn$Entries.class
+     1137  1980-02-01 00:00   androidx/room/RenameColumn.class
+     1000  1980-02-01 00:00   androidx/room/RenameTable$Entries.class
+     1081  1980-02-01 00:00   androidx/room/RenameTable.class
+      868  1980-02-01 00:00   androidx/room/RewriteQueriesToDropUnusedColumns.class
+     2277  1980-02-01 00:00   androidx/room/RoomMasterTable.class
+     1803  1980-02-01 00:00   androidx/room/RoomWarnings$Companion.class
+     2837  1980-02-01 00:00   androidx/room/RoomWarnings.class
+      832  1980-02-01 00:00   androidx/room/SkipQueryVerification.class
+      785  1980-02-01 00:00   androidx/room/Transaction.class
+      791  1980-02-01 00:00   androidx/room/TypeConverter.class
+     1253  1980-02-01 00:00   androidx/room/TypeConverters.class
+     1148  1980-02-01 00:00   androidx/room/Update.class
+     1070  1980-02-01 00:00   androidx/room/Upsert.class
+---------                     -------
+   101858                     67 files
 ===== INFO COMPILE OUTCOME =====
 info compile exit: 1
 
@@ -920,7 +1311,7 @@ e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kot
 e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:53:6 Unresolved reference: Provides
 e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:55:26 Unresolved reference: ApplicationContext
 e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:64:6 Unresolved reference: Provides
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_7-1798010319968.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_7-1798010497292.json
 
 FAILURE: Build failed with an exception.
 
