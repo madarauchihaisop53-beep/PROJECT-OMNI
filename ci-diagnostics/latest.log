@@ -1,148 +1,148 @@
-Workflow run: 51272718545 for 61b84da36f581ee300cc208eb32e79632e8af42a on arena/6b2a1d97-project-omni
+Workflow run: 51273242436 for cd1e99f54a1bc083dc879b5c53316ee11810fe74 on arena/6b2a1d97-project-omni
 ===== ASSEMBLE LOG (tail) =====
 Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :app:preBuild UP-TO-DATE
 > Task :app:preDebugBuild UP-TO-DATE
+> Task :core:model:checkKotlinGradlePluginConfigurationErrors
 > Task :domain:checkKotlinGradlePluginConfigurationErrors
 > Task :core:common:checkKotlinGradlePluginConfigurationErrors
-> Task :core:model:checkKotlinGradlePluginConfigurationErrors
 > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
-> Task :domain:processResources NO-SOURCE
-> Task :core:database:preBuild UP-TO-DATE
-> Task :core:database:preDebugBuild UP-TO-DATE
 > Task :core:common:processResources NO-SOURCE
+> Task :domain:processResources NO-SOURCE
 > Task :app:checkKotlinGradlePluginConfigurationErrors
-> Task :core:designsystem:preBuild UP-TO-DATE
-> Task :core:designsystem:preDebugBuild UP-TO-DATE
 > Task :data:battery:preBuild UP-TO-DATE
 > Task :data:battery:preDebugBuild UP-TO-DATE
-> Task :core:database:writeDebugAarMetadata
+> Task :core:database:preBuild UP-TO-DATE
+> Task :core:designsystem:preBuild UP-TO-DATE
+> Task :core:database:preDebugBuild UP-TO-DATE
+> Task :core:designsystem:preDebugBuild UP-TO-DATE
+> Task :core:designsystem:writeDebugAarMetadata
 > Task :data:device:preBuild UP-TO-DATE
 > Task :data:device:preDebugBuild UP-TO-DATE
 > Task :data:battery:writeDebugAarMetadata
-> Task :core:designsystem:writeDebugAarMetadata
+> Task :core:database:writeDebugAarMetadata
 > Task :data:storage:preBuild UP-TO-DATE
-> Task :data:storage:preDebugBuild UP-TO-DATE
 > Task :data:telemetry:preBuild UP-TO-DATE
+> Task :data:storage:preDebugBuild UP-TO-DATE
 > Task :data:telemetry:preDebugBuild UP-TO-DATE
-> Task :data:telemetry:writeDebugAarMetadata
+> Task :data:device:writeDebugAarMetadata
 > Task :feature:assistant:preBuild UP-TO-DATE
 > Task :feature:assistant:preDebugBuild UP-TO-DATE
+> Task :data:telemetry:writeDebugAarMetadata
 > Task :data:storage:writeDebugAarMetadata
 > Task :feature:battery:preBuild UP-TO-DATE
-> Task :feature:battery:preDebugBuild UP-TO-DATE
-> Task :data:device:writeDebugAarMetadata
-> Task :feature:assistant:writeDebugAarMetadata
 > Task :feature:dashboard:preBuild UP-TO-DATE
-> Task :feature:device:preBuild UP-TO-DATE
 > Task :feature:dashboard:preDebugBuild UP-TO-DATE
-> Task :feature:device:preDebugBuild UP-TO-DATE
+> Task :feature:battery:preDebugBuild UP-TO-DATE
+> Task :feature:assistant:writeDebugAarMetadata
+> Task :feature:dashboard:writeDebugAarMetadata
+> Task :feature:device:preBuild UP-TO-DATE
 > Task :feature:battery:writeDebugAarMetadata
 > Task :feature:performance:preBuild UP-TO-DATE
-> Task :feature:performance:preDebugBuild UP-TO-DATE
-> Task :feature:device:writeDebugAarMetadata
+> Task :feature:device:preDebugBuild UP-TO-DATE
 > Task :feature:storage:preBuild UP-TO-DATE
+> Task :feature:performance:preDebugBuild UP-TO-DATE
 > Task :feature:storage:preDebugBuild UP-TO-DATE
-> Task :feature:dashboard:writeDebugAarMetadata
-> Task :feature:performance:writeDebugAarMetadata
+> Task :feature:device:writeDebugAarMetadata
 > Task :feature:storage:writeDebugAarMetadata
+> Task :feature:performance:writeDebugAarMetadata
 > Task :app:generateDebugResValues
 > Task :core:database:generateDebugResValues
 > Task :core:designsystem:generateDebugResValues
-> Task :core:database:generateDebugResources
 > Task :core:designsystem:generateDebugResources
-> Task :core:designsystem:packageDebugResources
+> Task :core:database:generateDebugResources
 > Task :core:database:packageDebugResources
-> Task :data:device:generateDebugResValues FROM-CACHE
-> Task :data:battery:generateDebugResValues FROM-CACHE
-> Task :data:device:generateDebugResources FROM-CACHE
-> Task :data:battery:generateDebugResources FROM-CACHE
+> Task :core:designsystem:packageDebugResources
+> Task :data:device:generateDebugResValues
+> Task :data:battery:generateDebugResValues
+> Task :data:device:generateDebugResources
+> Task :data:battery:generateDebugResources
 > Task :data:device:packageDebugResources
 > Task :data:battery:packageDebugResources
-> Task :data:storage:generateDebugResValues FROM-CACHE
-> Task :data:telemetry:generateDebugResValues FROM-CACHE
-> Task :data:telemetry:generateDebugResources FROM-CACHE
-> Task :data:storage:generateDebugResources FROM-CACHE
-> Task :data:telemetry:packageDebugResources
-> Task :feature:assistant:generateDebugResValues FROM-CACHE
-> Task :feature:assistant:generateDebugResources FROM-CACHE
-> Task :feature:assistant:packageDebugResources
+> Task :data:telemetry:generateDebugResValues
+> Task :data:storage:generateDebugResValues
+> Task :data:telemetry:generateDebugResources
+> Task :data:storage:generateDebugResources
 > Task :data:storage:packageDebugResources
-> Task :feature:battery:generateDebugResValues FROM-CACHE
-> Task :feature:dashboard:generateDebugResValues FROM-CACHE
-> Task :feature:battery:generateDebugResources FROM-CACHE
-> Task :feature:dashboard:generateDebugResources FROM-CACHE
+> Task :data:telemetry:packageDebugResources
+> Task :feature:battery:generateDebugResValues
+> Task :feature:assistant:generateDebugResValues
+> Task :feature:assistant:generateDebugResources
+> Task :feature:battery:generateDebugResources
+> Task :feature:assistant:packageDebugResources
+> Task :feature:dashboard:generateDebugResValues
+> Task :feature:dashboard:generateDebugResources
 > Task :feature:battery:packageDebugResources
+> Task :feature:device:generateDebugResValues
+> Task :feature:device:generateDebugResources
 > Task :feature:dashboard:packageDebugResources
-> Task :feature:device:generateDebugResValues FROM-CACHE
-> Task :feature:performance:generateDebugResValues FROM-CACHE
-> Task :feature:device:generateDebugResources FROM-CACHE
-> Task :feature:performance:generateDebugResources FROM-CACHE
+> Task :feature:performance:generateDebugResValues
 > Task :feature:device:packageDebugResources
+> Task :feature:performance:generateDebugResources
+> Task :feature:storage:generateDebugResValues
+> Task :feature:storage:generateDebugResources
 > Task :feature:performance:packageDebugResources
-> Task :feature:storage:generateDebugResValues FROM-CACHE
-> Task :feature:storage:generateDebugResources FROM-CACHE
 > Task :core:database:extractDeepLinksDebug
 > Task :feature:storage:packageDebugResources
-> Task :core:designsystem:extractDeepLinksDebug FROM-CACHE
+> Task :core:designsystem:extractDeepLinksDebug
 > Task :core:designsystem:processDebugManifest
 > Task :core:database:processDebugManifest
-> Task :data:battery:extractDeepLinksDebug FROM-CACHE
-> Task :data:device:extractDeepLinksDebug FROM-CACHE
+> Task :data:battery:extractDeepLinksDebug
+> Task :data:device:extractDeepLinksDebug
 > Task :data:battery:processDebugManifest
-> Task :data:storage:extractDeepLinksDebug FROM-CACHE
+> Task :data:storage:extractDeepLinksDebug
 > Task :data:device:processDebugManifest
+> Task :data:telemetry:extractDeepLinksDebug
 > Task :data:storage:processDebugManifest
-> Task :data:telemetry:extractDeepLinksDebug FROM-CACHE
-> Task :feature:assistant:extractDeepLinksDebug FROM-CACHE
+> Task :feature:assistant:extractDeepLinksDebug
 > Task :data:telemetry:processDebugManifest
-> Task :feature:battery:extractDeepLinksDebug FROM-CACHE
+> Task :feature:battery:extractDeepLinksDebug
 > Task :feature:assistant:processDebugManifest
-> Task :feature:dashboard:extractDeepLinksDebug FROM-CACHE
+> Task :feature:dashboard:extractDeepLinksDebug
 > Task :feature:battery:processDebugManifest
-> Task :feature:device:extractDeepLinksDebug FROM-CACHE
+> Task :feature:device:extractDeepLinksDebug
 > Task :feature:dashboard:processDebugManifest
+> Task :feature:performance:extractDeepLinksDebug
 > Task :feature:device:processDebugManifest
-> Task :feature:storage:extractDeepLinksDebug FROM-CACHE
-> Task :feature:performance:extractDeepLinksDebug FROM-CACHE
+> Task :feature:storage:extractDeepLinksDebug
 > Task :feature:performance:processDebugManifest
 > Task :feature:storage:processDebugManifest
-> Task :core:designsystem:compileDebugLibraryResources
 > Task :core:database:compileDebugLibraryResources
+> Task :core:designsystem:compileDebugLibraryResources
 > Task :core:designsystem:parseDebugLocalResources
 > Task :core:database:parseDebugLocalResources
-> Task :core:designsystem:generateDebugRFile
 > Task :core:database:generateDebugRFile
-> Task :data:battery:compileDebugLibraryResources FROM-CACHE
-> Task :data:device:compileDebugLibraryResources FROM-CACHE
-> Task :data:battery:parseDebugLocalResources FROM-CACHE
-> Task :data:device:parseDebugLocalResources FROM-CACHE
+> Task :core:designsystem:generateDebugRFile
+> Task :data:battery:compileDebugLibraryResources
+> Task :data:battery:parseDebugLocalResources
+> Task :data:device:compileDebugLibraryResources
 > Task :data:battery:generateDebugRFile
-> Task :data:device:generateDebugRFile
-> Task :data:storage:compileDebugLibraryResources FROM-CACHE
-> Task :data:telemetry:compileDebugLibraryResources FROM-CACHE
-> Task :data:storage:parseDebugLocalResources FROM-CACHE
-> Task :data:telemetry:parseDebugLocalResources FROM-CACHE
-> Task :data:telemetry:generateDebugRFile
+> Task :data:storage:compileDebugLibraryResources
+> Task :data:device:parseDebugLocalResources
+> Task :data:storage:parseDebugLocalResources
 > Task :data:storage:generateDebugRFile
-> Task :feature:battery:compileDebugLibraryResources FROM-CACHE
-> Task :feature:assistant:compileDebugLibraryResources FROM-CACHE
-> Task :feature:battery:parseDebugLocalResources FROM-CACHE
-> Task :feature:assistant:parseDebugLocalResources FROM-CACHE
-> Task :feature:battery:generateDebugRFile
+> Task :data:device:generateDebugRFile
+> Task :data:telemetry:compileDebugLibraryResources
+> Task :feature:assistant:compileDebugLibraryResources
+> Task :data:telemetry:parseDebugLocalResources
+> Task :feature:assistant:parseDebugLocalResources
+> Task :data:telemetry:generateDebugRFile
 > Task :feature:assistant:generateDebugRFile
-> Task :feature:device:compileDebugLibraryResources FROM-CACHE
-> Task :feature:dashboard:compileDebugLibraryResources FROM-CACHE
-> Task :feature:dashboard:parseDebugLocalResources FROM-CACHE
-> Task :feature:device:parseDebugLocalResources FROM-CACHE
-> Task :feature:device:generateDebugRFile
+> Task :feature:dashboard:compileDebugLibraryResources
+> Task :feature:battery:compileDebugLibraryResources
+> Task :feature:battery:parseDebugLocalResources
+> Task :feature:dashboard:parseDebugLocalResources
+> Task :feature:battery:generateDebugRFile
 > Task :feature:dashboard:generateDebugRFile
-> Task :feature:performance:compileDebugLibraryResources FROM-CACHE
-> Task :feature:storage:compileDebugLibraryResources FROM-CACHE
-> Task :feature:storage:parseDebugLocalResources FROM-CACHE
-> Task :feature:performance:parseDebugLocalResources FROM-CACHE
+> Task :feature:device:compileDebugLibraryResources
+> Task :feature:performance:compileDebugLibraryResources
+> Task :feature:device:parseDebugLocalResources
+> Task :feature:performance:parseDebugLocalResources
+> Task :feature:device:generateDebugRFile
 > Task :feature:performance:generateDebugRFile
 > Task :core:database:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:storage:compileDebugLibraryResources
+> Task :feature:storage:parseDebugLocalResources
 > Task :feature:storage:generateDebugRFile
 > Task :core:designsystem:checkKotlinGradlePluginConfigurationErrors
 > Task :core:designsystem:javaPreCompileDebug
@@ -150,23 +150,23 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :data:battery:javaPreCompileDebug
 > Task :core:model:processResources NO-SOURCE
 > Task :data:device:checkKotlinGradlePluginConfigurationErrors
-> Task :data:device:javaPreCompileDebug FROM-CACHE
+> Task :data:device:javaPreCompileDebug
 > Task :data:storage:checkKotlinGradlePluginConfigurationErrors
-> Task :data:storage:javaPreCompileDebug FROM-CACHE
+> Task :data:storage:javaPreCompileDebug
 > Task :data:telemetry:checkKotlinGradlePluginConfigurationErrors
-> Task :data:telemetry:javaPreCompileDebug FROM-CACHE
+> Task :data:telemetry:javaPreCompileDebug
 > Task :feature:assistant:checkKotlinGradlePluginConfigurationErrors
-> Task :feature:assistant:javaPreCompileDebug FROM-CACHE
+> Task :feature:assistant:javaPreCompileDebug
 > Task :feature:battery:checkKotlinGradlePluginConfigurationErrors
-> Task :feature:battery:javaPreCompileDebug FROM-CACHE
+> Task :feature:battery:javaPreCompileDebug
 > Task :feature:dashboard:checkKotlinGradlePluginConfigurationErrors
-> Task :feature:dashboard:javaPreCompileDebug FROM-CACHE
+> Task :feature:dashboard:javaPreCompileDebug
 > Task :feature:device:checkKotlinGradlePluginConfigurationErrors
-> Task :feature:device:javaPreCompileDebug FROM-CACHE
+> Task :feature:device:javaPreCompileDebug
 > Task :feature:performance:checkKotlinGradlePluginConfigurationErrors
-> Task :feature:performance:javaPreCompileDebug FROM-CACHE
+> Task :feature:performance:javaPreCompileDebug
 > Task :feature:storage:checkKotlinGradlePluginConfigurationErrors
-> Task :feature:storage:javaPreCompileDebug FROM-CACHE
+> Task :feature:storage:javaPreCompileDebug
 > Task :core:designsystem:mergeDebugShaders
 > Task :core:designsystem:compileDebugShaders NO-SOURCE
 > Task :core:designsystem:generateDebugAssets UP-TO-DATE
@@ -250,29 +250,34 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :app:packageDebugResources
 > Task :app:parseDebugLocalResources
 > Task :app:createDebugCompatibleScreenManifests
-> Task :app:extractDeepLinksDebug FROM-CACHE
+> Task :app:extractDeepLinksDebug
+> Task :app:mergeDebugResources
+> Task :core:database:javaPreCompileDebug
+> Task :core:database:mergeDebugShaders
+> Task :core:database:compileDebugShaders NO-SOURCE
+> Task :core:database:generateDebugAssets UP-TO-DATE
+> Task :core:database:packageDebugAssets
+> Task :core:database:mergeDebugJniLibFolders
+> Task :core:database:mergeDebugNativeLibs NO-SOURCE
+> Task :core:database:copyDebugJniLibsProjectOnly
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:javaPreCompileDebug
 > Task :core:model:compileKotlin
 > Task :core:model:compileJava NO-SOURCE
 > Task :core:model:classes UP-TO-DATE
 > Task :core:model:jar
-> Task :app:mergeDebugResources
-> Task :core:database:javaPreCompileDebug
-> Task :app:processDebugMainManifest
-> Task :app:processDebugManifest
-> Task :app:processDebugManifestForPackage
 > Task :app:processDebugResources
-> Task :app:javaPreCompileDebug FROM-CACHE
-> Task :core:database:kspDebugKotlin
 > Task :app:mergeDebugShaders
-> Task :core:common:compileKotlin
 > Task :app:compileDebugShaders NO-SOURCE
 > Task :app:generateDebugAssets UP-TO-DATE
-> Task :core:database:mergeDebugShaders
-> Task :core:database:compileDebugShaders NO-SOURCE
-> Task :core:database:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :core:database:kspDebugKotlin
+> Task :core:common:compileKotlin
 > Task :core:common:compileJava NO-SOURCE
 > Task :core:common:classes UP-TO-DATE
-> Task :core:database:packageDebugAssets
 > Task :core:common:jar
 
 > Task :core:database:compileDebugKotlin FAILED
@@ -288,10 +293,9 @@ e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kot
 e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:55:26 Unresolved reference: ApplicationContext
 e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:64:6 Unresolved reference: Provides
 
-> Task :app:mergeDebugAssets
 > Task :domain:compileKotlin
 > Task :core:designsystem:compileDebugKotlin
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798009711177.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798009894573.json
 
 FAILURE: Build failed with an exception.
 
@@ -421,13 +425,8 @@ Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionExcept
 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:40)
 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:29)
 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
-	at org.gradle.internal.execution.steps.BuildCacheStep.executeAndStoreInCache(BuildCacheStep.java:145)
-	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$4(BuildCacheStep.java:101)
-	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$5(BuildCacheStep.java:101)
-	at org.gradle.internal.Try$Success.map(Try.java:164)
-	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithCache(BuildCacheStep.java:85)
-	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$0(BuildCacheStep.java:74)
-	at org.gradle.internal.Either$Left.fold(Either.java:115)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:75)
+	at org.gradle.internal.Either$Right.fold(Either.java:175)
 	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
@@ -565,8 +564,8 @@ Caused by: org.jetbrains.kotlin.gradle.tasks.CompilationErrorException: Compilat
 	... 2 more
 
 
-BUILD FAILED in 1m 47s
-206 actionable tasks: 144 executed, 62 from cache
+BUILD FAILED in 1m 49s
+209 actionable tasks: 209 executed
 ===== TEST LOG (tail) =====
 (no test log)
 ===== DEPENDENCY TREES (debugCompileClasspath) =====
@@ -786,7 +785,7 @@ debugCompileClasspath - Compile classpath for /debug.
 (*) - Indicates repeated occurrences of a transitive dependency subtree. Gradle expands transitive dependency subtrees only once per project; repeat occurrences only display the root of the subtree, followed by this annotation.
 
 A web-based, searchable dependency report is available by adding the --scan option.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_6-1798009813432.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_6-1798009999556.json
 
 BUILD SUCCESSFUL in 2s
 1 actionable task: 1 executed
@@ -975,10 +974,98 @@ debugCompileClasspath - Compile classpath for /debug.
 (*) - Indicates repeated occurrences of a transitive dependency subtree. Gradle expands transitive dependency subtrees only once per project; repeat occurrences only display the root of the subtree, followed by this annotation.
 
 A web-based, searchable dependency report is available by adding the --scan option.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_6-1798009816087.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_6-1798010002221.json
 
 BUILD SUCCESSFUL in 2s
 1 actionable task: 1 executed
+===== COMPILE --info (dagger classpath lines) =====
+Transforming hilt-android-gradle-plugin-2.51.1.jar (com.google.dagger:hilt-android-gradle-plugin:2.51.1) with ExternalDependencyInstrumentingArtifactTransform
+Transforming dagger-2.28.3.jar (com.google.dagger:dagger:2.28.3) with ExternalDependencyInstrumentingArtifactTransform
+Transforming dagger-2.51.1.jar (com.google.dagger:dagger:2.51.1) with IdentityTransform
+Transforming hilt-android-2.51.1.aar (com.google.dagger:hilt-android:2.51.1) with AarToClassTransform
+Transforming hilt-core-2.51.1.jar (com.google.dagger:hilt-core:2.51.1) with IdentityTransform
+Transforming dagger-lint-aar-2.51.1.aar (com.google.dagger:dagger-lint-aar:2.51.1) with AarToClassTransform
+Transforming R.jar with ClasspathEntrySnapshotTransform
+Transforming hilt-android-2.51.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming hilt-core-2.51.1.jar with ClasspathEntrySnapshotTransform
+Transforming dagger-2.51.1.jar with ClasspathEntrySnapshotTransform
+Transforming fragment-1.5.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming activity-1.5.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming loader-1.0.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming viewpager-1.0.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming customview-1.0.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming core-1.13.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming lifecycle-livedata-2.6.2-api.jar with ClasspathEntrySnapshotTransform
+Transforming lifecycle-livedata-core-2.6.2-api.jar with ClasspathEntrySnapshotTransform
+Transforming lifecycle-runtime-2.6.2-api.jar with ClasspathEntrySnapshotTransform
+Transforming lifecycle-viewmodel-2.6.2-api.jar with ClasspathEntrySnapshotTransform
+Transforming lifecycle-common-2.6.2.jar with ClasspathEntrySnapshotTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2-api.jar with ClasspathEntrySnapshotTransform
+Transforming core-ktx-1.13.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming room-common-2.6.1.jar with ClasspathEntrySnapshotTransform
+Transforming room-runtime-2.6.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming room-ktx-2.6.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming annotation-experimental-1.4.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming savedstate-1.2.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming sqlite-framework-2.4.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming sqlite-2.4.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming versionedparcelable-1.1.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming collection-1.1.0.jar with ClasspathEntrySnapshotTransform
+Transforming core-runtime-2.2.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming core-common-2.2.0.jar with ClasspathEntrySnapshotTransform
+Transforming annotation-jvm-1.6.0.jar with ClasspathEntrySnapshotTransform
+Transforming kotlinx-coroutines-core-jvm-1.7.1.jar with ClasspathEntrySnapshotTransform
+Transforming kotlinx-coroutines-android-1.7.1.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-stdlib-jdk8-1.8.22.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-stdlib-jdk7-1.8.22.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-stdlib-1.9.24.jar with ClasspathEntrySnapshotTransform
+Transforming javax.inject-1.jar with ClasspathEntrySnapshotTransform
+Transforming dagger-lint-aar-2.51.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming jsr305-3.0.2.jar with ClasspathEntrySnapshotTransform
+Transforming annotations-23.0.0.jar with ClasspathEntrySnapshotTransform
+Transforming android.jar with ClasspathEntrySnapshotTransform
+Transforming core-lambda-stubs.jar with ClasspathEntrySnapshotTransform
+Transforming R.jar with ClasspathEntrySnapshotTransform
+Transforming hilt-android-2.51.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming hilt-core-2.51.1.jar with ClasspathEntrySnapshotTransform
+Transforming dagger-2.51.1.jar with ClasspathEntrySnapshotTransform
+Transforming fragment-1.5.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming activity-1.5.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming loader-1.0.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming viewpager-1.0.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming customview-1.0.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming core-1.13.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming lifecycle-livedata-2.6.2-api.jar with ClasspathEntrySnapshotTransform
+Transforming lifecycle-livedata-core-2.6.2-api.jar with ClasspathEntrySnapshotTransform
+Transforming lifecycle-runtime-2.6.2-api.jar with ClasspathEntrySnapshotTransform
+Transforming lifecycle-viewmodel-2.6.2-api.jar with ClasspathEntrySnapshotTransform
+Transforming lifecycle-common-2.6.2.jar with ClasspathEntrySnapshotTransform
+Transforming lifecycle-viewmodel-savedstate-2.6.2-api.jar with ClasspathEntrySnapshotTransform
+Transforming core-ktx-1.13.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming room-common-2.6.1.jar with ClasspathEntrySnapshotTransform
+Transforming room-runtime-2.6.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming room-ktx-2.6.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming annotation-experimental-1.4.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming savedstate-1.2.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming sqlite-framework-2.4.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming sqlite-2.4.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming versionedparcelable-1.1.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming collection-1.1.0.jar with ClasspathEntrySnapshotTransform
+Transforming core-runtime-2.2.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming core-common-2.2.0.jar with ClasspathEntrySnapshotTransform
+Transforming annotation-jvm-1.6.0.jar with ClasspathEntrySnapshotTransform
+Transforming kotlinx-coroutines-core-jvm-1.7.1.jar with ClasspathEntrySnapshotTransform
+Transforming kotlinx-coroutines-android-1.7.1.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-stdlib-jdk8-1.8.22.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-stdlib-jdk7-1.8.22.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-stdlib-1.9.24.jar with ClasspathEntrySnapshotTransform
+Transforming javax.inject-1.jar with ClasspathEntrySnapshotTransform
+Transforming dagger-lint-aar-2.51.1-api.jar with ClasspathEntrySnapshotTransform
+Transforming jsr305-3.0.2.jar with ClasspathEntrySnapshotTransform
+Transforming annotations-23.0.0.jar with ClasspathEntrySnapshotTransform
+Transforming android.jar with ClasspathEntrySnapshotTransform
+Transforming core-lambda-stubs.jar with ClasspathEntrySnapshotTransform
+Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JVM, reportCategories=[0, 3], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[]), areFileChangesKnown=false, modifiedFiles=null, deletedFiles=null, classpathChanges=NotAvailableForNonIncrementalRun, workingDir=/home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/kotlin/compileDebugKotlin/cacheable, multiModuleICSettings=MultiModuleICSettings(buildHistoryFile=/home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/kotlin/compileDebugKotlin/local-state/build-history.bin, useModuleDetection=true), usePreciseJavaTracking=true, outputFiles=[/home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/tmp/kotlin-classes/debug, /home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/kotlin/compileDebugKotlin/cacheable, /home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/kotlin/compileDebugKotlin/local-state])
 ===== HILT ARTIFACTS IN GRADLE CACHE =====
 /home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger.hilt.android
 /home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger.hilt.android/com.google.dagger.hilt.android.gradle.plugin
