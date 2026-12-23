@@ -101,6 +101,13 @@ jobs:
           echo "--- hilt-android aar: $a" >> ci-diagnostics/latest.log
           ls -la "$a" >> ci-diagnostics/latest.log 2>&1 || true
           unzip -l "$a" 2>&1 | head -20 >> ci-diagnostics/latest.log || true
+          echo "===== FULL JAR LISTINGS =====" >> ci-diagnostics/latest.log
+          for j in dagger-2.51.1.jar hilt-core-2.51.1.jar room-common-2.6.1.jar; do
+            f=$(find ~/.gradle/caches/modules-2 -name "$j" | head -1)
+            echo "--- $j $f" >> ci-diagnostics/latest.log
+            sha1sum "$f" >> ci-diagnostics/latest.log 2>&1 || true
+            unzip -l "$f" >> ci-diagnostics/latest.log 2>&1 || true
+          done
           echo "===== INFO COMPILE OUTCOME =====" >> ci-diagnostics/latest.log
           ./gradlew :core:database:compileDebugKotlin --no-build-cache -Pkotlin.incremental=false > /tmp/info-compile.log 2>&1; echo "info compile exit: $?" >> ci-diagnostics/latest.log
           tail -n 30 /tmp/info-compile.log >> ci-diagnostics/latest.log || true
