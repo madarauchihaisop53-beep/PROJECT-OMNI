@@ -8,10 +8,9 @@ on:
   workflow_dispatch:
 
 permissions:
-  # contents: write is required only by the temporary diagnostics step
-  # below, which commits the failing build log back to this branch so it
-  # can be read in environments where Actions log/artifact hosts are
-  # unreachable. The step is removed once the build is green.
+  # contents: write is required only by the temporary Room-schema bootstrap
+  # step below, which commits the generated schema JSON back to this branch.
+  # It is removed once schemas/1.json is committed to the repository.
   contents: write
 
 concurrency:
@@ -70,54 +69,19 @@ jobs:
         continue-on-error: true
         run: ./gradlew :app:lintDebug --stacktrace
 
-      - name: Publish build diagnostics to branch (temporary)
-        if: failure()
+      - name: Commit generated Room schema (temporary bootstrap)
+        if: success() && github.event_name == 'push'
         run: |
           set +e
-          mkdir -p ci-diagnostics
-          {
-            echo "Workflow run: ${GITHUB_RUN_ID} for ${GITHUB_SHA} on ${GITHUB_REF_NAME}"
-            echo "===== ASSEMBLE LOG (tail) ====="
-            tail -n 800 /tmp/assemble.log 2>/dev/null || echo "(no assemble log)"
-            echo "===== TEST LOG (tail) ====="
-            tail -n 800 /tmp/tests.log 2>/dev/null || echo "(no test log)"
-          } > ci-diagnostics/latest.log
-          echo "===== DEPENDENCY TREES (debugCompileClasspath) =====" >> ci-diagnostics/latest.log
-          ./gradlew :core:database:dependencies --configuration debugCompileClasspath >> ci-diagnostics/latest.log 2>&1 || true
-          ./gradlew :data:battery:dependencies --configuration debugCompileClasspath >> ci-diagnostics/latest.log 2>&1 || true
-          echo "===== COMPILE --info (dagger classpath lines) =====" >> ci-diagnostics/latest.log
-          ./gradlew :core:database:compileDebugKotlin --no-build-cache --info 2>&1 | grep -i -E "dagger|hilt|classpath" | head -n 120 >> ci-diagnostics/latest.log || true
-          echo "===== JAR INTEGRITY =====" >> ci-diagnostics/latest.log
-          for j in dagger-2.51.1.jar hilt-core-2.51.1.jar; do
-            f=$(find ~/.gradle/caches/modules-2 -name "$j" | head -1)
-            echo "--- $j: $f" >> ci-diagnostics/latest.log
-            ls -la "$f" >> ci-diagnostics/latest.log 2>&1 || true
-            unzip -l "$f" 2>&1 | grep -E "com/google/dagger/(Module|Provides)|files|Archive" >> ci-diagnostics/latest.log || true
-          done
-          a=$(find ~/.gradle/caches/modules-2 -name "hilt-android-2.51.1.aar" | head -1)
-          echo "--- hilt-android aar: $a" >> ci-diagnostics/latest.log
-          ls -la "$a" >> ci-diagnostics/latest.log 2>&1 || true
-          unzip -l "$a" 2>&1 | head -20 >> ci-diagnostics/latest.log || true
-          echo "===== FULL JAR LISTINGS =====" >> ci-diagnostics/latest.log
-          for j in dagger-2.51.1.jar hilt-core-2.51.1.jar room-common-2.6.1.jar; do
-            f=$(find ~/.gradle/caches/modules-2 -name "$j" | head -1)
-            echo "--- $j $f" >> ci-diagnostics/latest.log
-            sha1sum "$f" >> ci-diagnostics/latest.log 2>&1 || true
-            unzip -l "$f" >> ci-diagnostics/latest.log 2>&1 || true
-          done
-          echo "===== INFO COMPILE OUTCOME =====" >> ci-diagnostics/latest.log
-          ./gradlew :core:database:compileDebugKotlin --no-build-cache -Pkotlin.incremental=false > /tmp/info-compile.log 2>&1; echo "info compile exit: $?" >> ci-diagnostics/latest.log
-          tail -n 30 /tmp/info-compile.log >> ci-diagnostics/latest.log || true
-          echo "===== HILT ARTIFACTS IN GRADLE CACHE =====" >> ci-diagnostics/latest.log
-          find ~/.gradle/caches/modules-2 -iname "*hilt*" -o -iname "*dagger*" 2>/dev/null | head -n 60 >> ci-diagnostics/latest.log || true
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ci-diagnostics/latest.log
-          if git diff --cached --quiet; then
-            echo "No diagnostics changes to commit."
+          mkdir -p core/database/schemas
+          if git diff --quiet -- core/database/schemas; then
+            echo "Room schema unchanged."
             exit 0
           fi
-          git commit -m "ci: publish build diagnostics [skip ci]"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add core/database/schemas
+          git commit -m "Add generated Room schema v1 [skip ci]"
           git push origin HEAD:${GITHUB_REF_NAME}
 
       - name: Upload debug APK
