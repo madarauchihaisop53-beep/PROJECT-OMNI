@@ -1,4 +1,4 @@
-Workflow run: 51272168960 for d55d68b6bb771c367b4eaf073a9e26983dd8328b on arena/6b2a1d97-project-omni
+Workflow run: 51272718545 for 61b84da36f581ee300cc208eb32e79632e8af42a on arena/6b2a1d97-project-omni
 ===== ASSEMBLE LOG (tail) =====
 Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :app:preBuild UP-TO-DATE
@@ -7,56 +7,56 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :core:common:checkKotlinGradlePluginConfigurationErrors
 > Task :core:model:checkKotlinGradlePluginConfigurationErrors
 > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
-> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :domain:processResources NO-SOURCE
 > Task :core:database:preBuild UP-TO-DATE
 > Task :core:database:preDebugBuild UP-TO-DATE
-> Task :domain:processResources NO-SOURCE
-> Task :core:designsystem:preBuild UP-TO-DATE
 > Task :core:common:processResources NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :core:designsystem:preBuild UP-TO-DATE
+> Task :core:designsystem:preDebugBuild UP-TO-DATE
 > Task :data:battery:preBuild UP-TO-DATE
 > Task :data:battery:preDebugBuild UP-TO-DATE
-> Task :core:designsystem:preDebugBuild UP-TO-DATE
-> Task :core:designsystem:writeDebugAarMetadata
-> Task :data:battery:writeDebugAarMetadata
 > Task :core:database:writeDebugAarMetadata
-> Task :data:storage:preBuild UP-TO-DATE
-> Task :data:telemetry:preBuild UP-TO-DATE
-> Task :data:telemetry:preDebugBuild UP-TO-DATE
 > Task :data:device:preBuild UP-TO-DATE
 > Task :data:device:preDebugBuild UP-TO-DATE
+> Task :data:battery:writeDebugAarMetadata
+> Task :core:designsystem:writeDebugAarMetadata
+> Task :data:storage:preBuild UP-TO-DATE
 > Task :data:storage:preDebugBuild UP-TO-DATE
+> Task :data:telemetry:preBuild UP-TO-DATE
+> Task :data:telemetry:preDebugBuild UP-TO-DATE
 > Task :data:telemetry:writeDebugAarMetadata
-> Task :data:storage:writeDebugAarMetadata
 > Task :feature:assistant:preBuild UP-TO-DATE
-> Task :data:device:writeDebugAarMetadata
-> Task :feature:battery:preBuild UP-TO-DATE
-> Task :feature:dashboard:preBuild UP-TO-DATE
 > Task :feature:assistant:preDebugBuild UP-TO-DATE
+> Task :data:storage:writeDebugAarMetadata
+> Task :feature:battery:preBuild UP-TO-DATE
 > Task :feature:battery:preDebugBuild UP-TO-DATE
-> Task :feature:dashboard:preDebugBuild UP-TO-DATE
-> Task :feature:dashboard:writeDebugAarMetadata
-> Task :feature:device:preBuild UP-TO-DATE
-> Task :feature:battery:writeDebugAarMetadata
+> Task :data:device:writeDebugAarMetadata
 > Task :feature:assistant:writeDebugAarMetadata
+> Task :feature:dashboard:preBuild UP-TO-DATE
+> Task :feature:device:preBuild UP-TO-DATE
+> Task :feature:dashboard:preDebugBuild UP-TO-DATE
 > Task :feature:device:preDebugBuild UP-TO-DATE
-> Task :feature:storage:preBuild UP-TO-DATE
+> Task :feature:battery:writeDebugAarMetadata
 > Task :feature:performance:preBuild UP-TO-DATE
 > Task :feature:performance:preDebugBuild UP-TO-DATE
-> Task :feature:storage:preDebugBuild UP-TO-DATE
 > Task :feature:device:writeDebugAarMetadata
-> Task :feature:storage:writeDebugAarMetadata
+> Task :feature:storage:preBuild UP-TO-DATE
+> Task :feature:storage:preDebugBuild UP-TO-DATE
+> Task :feature:dashboard:writeDebugAarMetadata
 > Task :feature:performance:writeDebugAarMetadata
+> Task :feature:storage:writeDebugAarMetadata
 > Task :app:generateDebugResValues
-> Task :core:database:generateDebugResValues FROM-CACHE
-> Task :core:designsystem:generateDebugResValues FROM-CACHE
-> Task :core:designsystem:generateDebugResources
+> Task :core:database:generateDebugResValues
+> Task :core:designsystem:generateDebugResValues
 > Task :core:database:generateDebugResources
+> Task :core:designsystem:generateDebugResources
 > Task :core:designsystem:packageDebugResources
 > Task :core:database:packageDebugResources
-> Task :data:battery:generateDebugResValues FROM-CACHE
 > Task :data:device:generateDebugResValues FROM-CACHE
-> Task :data:battery:generateDebugResources FROM-CACHE
+> Task :data:battery:generateDebugResValues FROM-CACHE
 > Task :data:device:generateDebugResources FROM-CACHE
+> Task :data:battery:generateDebugResources FROM-CACHE
 > Task :data:device:packageDebugResources
 > Task :data:battery:packageDebugResources
 > Task :data:storage:generateDebugResValues FROM-CACHE
@@ -65,53 +65,52 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :data:storage:generateDebugResources FROM-CACHE
 > Task :data:telemetry:packageDebugResources
 > Task :feature:assistant:generateDebugResValues FROM-CACHE
-> Task :data:storage:packageDebugResources
 > Task :feature:assistant:generateDebugResources FROM-CACHE
-> Task :feature:battery:generateDebugResValues FROM-CACHE
-> Task :feature:battery:generateDebugResources FROM-CACHE
 > Task :feature:assistant:packageDebugResources
+> Task :data:storage:packageDebugResources
+> Task :feature:battery:generateDebugResValues FROM-CACHE
 > Task :feature:dashboard:generateDebugResValues FROM-CACHE
+> Task :feature:battery:generateDebugResources FROM-CACHE
 > Task :feature:dashboard:generateDebugResources FROM-CACHE
 > Task :feature:battery:packageDebugResources
-> Task :feature:device:generateDebugResValues FROM-CACHE
-> Task :feature:device:generateDebugResources FROM-CACHE
 > Task :feature:dashboard:packageDebugResources
+> Task :feature:device:generateDebugResValues FROM-CACHE
 > Task :feature:performance:generateDebugResValues FROM-CACHE
+> Task :feature:device:generateDebugResources FROM-CACHE
 > Task :feature:performance:generateDebugResources FROM-CACHE
 > Task :feature:device:packageDebugResources
-> Task :feature:storage:generateDebugResValues FROM-CACHE
 > Task :feature:performance:packageDebugResources
+> Task :feature:storage:generateDebugResValues FROM-CACHE
 > Task :feature:storage:generateDebugResources FROM-CACHE
 > Task :core:database:extractDeepLinksDebug
 > Task :feature:storage:packageDebugResources
 > Task :core:designsystem:extractDeepLinksDebug FROM-CACHE
-> Task :core:database:processDebugManifest
 > Task :core:designsystem:processDebugManifest
+> Task :core:database:processDebugManifest
 > Task :data:battery:extractDeepLinksDebug FROM-CACHE
 > Task :data:device:extractDeepLinksDebug FROM-CACHE
 > Task :data:battery:processDebugManifest
 > Task :data:storage:extractDeepLinksDebug FROM-CACHE
 > Task :data:device:processDebugManifest
-> Task :data:telemetry:extractDeepLinksDebug FROM-CACHE
 > Task :data:storage:processDebugManifest
+> Task :data:telemetry:extractDeepLinksDebug FROM-CACHE
 > Task :feature:assistant:extractDeepLinksDebug FROM-CACHE
 > Task :data:telemetry:processDebugManifest
 > Task :feature:battery:extractDeepLinksDebug FROM-CACHE
-> Task :feature:battery:processDebugManifest
-> Task :feature:dashboard:extractDeepLinksDebug FROM-CACHE
 > Task :feature:assistant:processDebugManifest
+> Task :feature:dashboard:extractDeepLinksDebug FROM-CACHE
+> Task :feature:battery:processDebugManifest
 > Task :feature:device:extractDeepLinksDebug FROM-CACHE
 > Task :feature:dashboard:processDebugManifest
-> Task :feature:performance:extractDeepLinksDebug FROM-CACHE
 > Task :feature:device:processDebugManifest
-> Task :feature:performance:processDebugManifest
 > Task :feature:storage:extractDeepLinksDebug FROM-CACHE
+> Task :feature:performance:extractDeepLinksDebug FROM-CACHE
+> Task :feature:performance:processDebugManifest
 > Task :feature:storage:processDebugManifest
 > Task :core:designsystem:compileDebugLibraryResources
 > Task :core:database:compileDebugLibraryResources
 > Task :core:designsystem:parseDebugLocalResources
 > Task :core:database:parseDebugLocalResources
-> Task :core:model:processResources NO-SOURCE
 > Task :core:designsystem:generateDebugRFile
 > Task :core:database:generateDebugRFile
 > Task :data:battery:compileDebugLibraryResources FROM-CACHE
@@ -120,35 +119,36 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :data:device:parseDebugLocalResources FROM-CACHE
 > Task :data:battery:generateDebugRFile
 > Task :data:device:generateDebugRFile
-> Task :data:telemetry:compileDebugLibraryResources FROM-CACHE
 > Task :data:storage:compileDebugLibraryResources FROM-CACHE
-> Task :data:telemetry:parseDebugLocalResources FROM-CACHE
+> Task :data:telemetry:compileDebugLibraryResources FROM-CACHE
 > Task :data:storage:parseDebugLocalResources FROM-CACHE
+> Task :data:telemetry:parseDebugLocalResources FROM-CACHE
 > Task :data:telemetry:generateDebugRFile
 > Task :data:storage:generateDebugRFile
 > Task :feature:battery:compileDebugLibraryResources FROM-CACHE
 > Task :feature:assistant:compileDebugLibraryResources FROM-CACHE
-> Task :feature:assistant:parseDebugLocalResources FROM-CACHE
 > Task :feature:battery:parseDebugLocalResources FROM-CACHE
+> Task :feature:assistant:parseDebugLocalResources FROM-CACHE
 > Task :feature:battery:generateDebugRFile
 > Task :feature:assistant:generateDebugRFile
-> Task :feature:dashboard:compileDebugLibraryResources FROM-CACHE
 > Task :feature:device:compileDebugLibraryResources FROM-CACHE
+> Task :feature:dashboard:compileDebugLibraryResources FROM-CACHE
 > Task :feature:dashboard:parseDebugLocalResources FROM-CACHE
 > Task :feature:device:parseDebugLocalResources FROM-CACHE
-> Task :feature:dashboard:generateDebugRFile
 > Task :feature:device:generateDebugRFile
-> Task :feature:storage:compileDebugLibraryResources FROM-CACHE
+> Task :feature:dashboard:generateDebugRFile
 > Task :feature:performance:compileDebugLibraryResources FROM-CACHE
+> Task :feature:storage:compileDebugLibraryResources FROM-CACHE
 > Task :feature:storage:parseDebugLocalResources FROM-CACHE
 > Task :feature:performance:parseDebugLocalResources FROM-CACHE
-> Task :feature:storage:generateDebugRFile
-> Task :core:database:checkKotlinGradlePluginConfigurationErrors
 > Task :feature:performance:generateDebugRFile
+> Task :core:database:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:storage:generateDebugRFile
 > Task :core:designsystem:checkKotlinGradlePluginConfigurationErrors
 > Task :core:designsystem:javaPreCompileDebug
 > Task :data:battery:checkKotlinGradlePluginConfigurationErrors
 > Task :data:battery:javaPreCompileDebug
+> Task :core:model:processResources NO-SOURCE
 > Task :data:device:checkKotlinGradlePluginConfigurationErrors
 > Task :data:device:javaPreCompileDebug FROM-CACHE
 > Task :data:storage:checkKotlinGradlePluginConfigurationErrors
@@ -239,43 +239,41 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :feature:device:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:device:copyDebugJniLibsProjectOnly
 > Task :feature:performance:mergeDebugJniLibFolders
-> Task :app:checkDebugAarMetadata
 > Task :feature:performance:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:performance:copyDebugJniLibsProjectOnly
-> Task :app:mapDebugSourceSetPaths
 > Task :feature:storage:mergeDebugJniLibFolders
 > Task :feature:storage:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:storage:copyDebugJniLibsProjectOnly
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
 > Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug FROM-CACHE
 > Task :core:model:compileKotlin
 > Task :core:model:compileJava NO-SOURCE
 > Task :core:model:classes UP-TO-DATE
 > Task :core:model:jar
 > Task :app:mergeDebugResources
-> Task :app:packageDebugResources
-> Task :app:parseDebugLocalResources
-> Task :app:createDebugCompatibleScreenManifests
-> Task :app:extractDeepLinksDebug FROM-CACHE
+> Task :core:database:javaPreCompileDebug
 > Task :app:processDebugMainManifest
 > Task :app:processDebugManifest
 > Task :app:processDebugManifestForPackage
-> Task :core:common:compileKotlin
-> Task :core:common:compileJava NO-SOURCE
-> Task :core:common:classes UP-TO-DATE
-> Task :core:common:jar
 > Task :app:processDebugResources
-> Task :core:database:javaPreCompileDebug
 > Task :app:javaPreCompileDebug FROM-CACHE
+> Task :core:database:kspDebugKotlin
 > Task :app:mergeDebugShaders
+> Task :core:common:compileKotlin
 > Task :app:compileDebugShaders NO-SOURCE
 > Task :app:generateDebugAssets UP-TO-DATE
 > Task :core:database:mergeDebugShaders
 > Task :core:database:compileDebugShaders NO-SOURCE
 > Task :core:database:generateDebugAssets UP-TO-DATE
+> Task :core:common:compileJava NO-SOURCE
+> Task :core:common:classes UP-TO-DATE
 > Task :core:database:packageDebugAssets
-> Task :app:mergeDebugAssets
-> Task :app:compressDebugAssets
-> Task :core:database:kspDebugKotlin
+> Task :core:common:jar
 
 > Task :core:database:compileDebugKotlin FAILED
 e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:8:12 Unresolved reference: google
@@ -290,9 +288,10 @@ e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kot
 e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:55:26 Unresolved reference: ApplicationContext
 e: file:///home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/src/main/kotlin/com/omni/core/database/OmniDatabase.kt:64:6 Unresolved reference: Provides
 
+> Task :app:mergeDebugAssets
 > Task :domain:compileKotlin
 > Task :core:designsystem:compileDebugKotlin
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798009542778.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798009711177.json
 
 FAILURE: Build failed with an exception.
 
@@ -338,6 +337,36 @@ org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':core:da
 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:116)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
+	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:44)
+	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:264)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:128)
+	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
 Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
@@ -470,6 +499,36 @@ Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionExcept
 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:116)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
+	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:44)
+	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:264)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:128)
+	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
 Caused by: org.jetbrains.kotlin.gradle.tasks.CompilationErrorException: Compilation error. See log for more details
@@ -506,7 +565,471 @@ Caused by: org.jetbrains.kotlin.gradle.tasks.CompilationErrorException: Compilat
 	... 2 more
 
 
-BUILD FAILED in 1m 26s
-207 actionable tasks: 143 executed, 64 from cache
+BUILD FAILED in 1m 47s
+206 actionable tasks: 144 executed, 62 from cache
 ===== TEST LOG (tail) =====
 (no test log)
+===== DEPENDENCY TREES (debugCompileClasspath) =====
+
+> Task :core:database:dependencies
+
+------------------------------------------------------------
+Project ':core:database'
+------------------------------------------------------------
+
+debugCompileClasspath - Compile classpath for /debug.
++--- com.google.dagger:hilt-android:2.51.1
+|    +--- com.google.dagger:dagger:2.51.1
+|    |    \--- javax.inject:javax.inject:1
+|    +--- com.google.dagger:dagger-lint-aar:2.51.1
+|    +--- com.google.dagger:hilt-core:2.51.1
+|    |    +--- com.google.dagger:dagger:2.51.1 (*)
+|    |    +--- com.google.code.findbugs:jsr305:3.0.2
+|    |    \--- javax.inject:javax.inject:1
+|    +--- com.google.code.findbugs:jsr305:3.0.2
+|    +--- androidx.activity:activity:1.5.1
+|    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0
+|    |    |    \--- androidx.annotation:annotation-jvm:1.6.0
+|    |    |         \--- org.jetbrains.kotlin:kotlin-stdlib:1.8.0 -> 1.9.24
+|    |    |              +--- org.jetbrains:annotations:13.0 -> 23.0.0
+|    |    |              +--- org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.0 -> 1.8.22 (c)
+|    |    |              +--- org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0 -> 1.8.22 (c)
+|    |    |              \--- org.jetbrains.kotlin:kotlin-stdlib-common:1.9.24 (c)
+|    |    +--- androidx.core:core:1.8.0 -> 1.13.1
+|    |    |    +--- androidx.annotation:annotation:1.6.0 (*)
+|    |    |    +--- androidx.annotation:annotation-experimental:1.4.0
+|    |    |    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.7.10 -> 1.9.24 (*)
+|    |    |    +--- androidx.lifecycle:lifecycle-runtime:2.6.2
+|    |    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    +--- androidx.arch.core:core-common:2.2.0
+|    |    |    |    |    \--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2
+|    |    |    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    |    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    |    |    +--- org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4 -> 1.7.1
+|    |    |    |    |    |    +--- org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.1
+|    |    |    |    |    |    |    \--- org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.7.1
+|    |    |    |    |    |    |         +--- org.jetbrains:annotations:23.0.0
+|    |    |    |    |    |    |         +--- org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.7.1
+|    |    |    |    |    |    |         |    +--- org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.1 (c)
+|    |    |    |    |    |    |         |    +--- org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.7.1 (c)
+|    |    |    |    |    |    |         |    \--- org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.1 (c)
+|    |    |    |    |    |    |         +--- org.jetbrains.kotlin:kotlin-stdlib-common:1.8.20 -> 1.9.24
+|    |    |    |    |    |    |         |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.9.24 (*)
+|    |    |    |    |    |    |         \--- org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.20 -> 1.8.22
+|    |    |    |    |    |    |              +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.22 -> 1.9.24 (*)
+|    |    |    |    |    |    |              \--- org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22
+|    |    |    |    |    |    |                   \--- org.jetbrains.kotlin:kotlin-stdlib:1.8.22 -> 1.9.24 (*)
+|    |    |    |    |    |    +--- org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.7.1 (*)
+|    |    |    |    |    |    \--- org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.20 -> 1.8.22 (*)
+|    |    |    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2 (c)
+|    |    |    |    |    +--- androidx.lifecycle:lifecycle-runtime:2.6.2 (c)
+|    |    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.6.2 (c)
+|    |    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2 (c)
+|    |    |    |    |    \--- androidx.lifecycle:lifecycle-livedata:2.6.2 (c)
+|    |    |    |    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2 (c)
+|    |    |    |    \--- androidx.lifecycle:lifecycle-livedata:2.6.2 (c)
+|    |    |    +--- androidx.versionedparcelable:versionedparcelable:1.1.1
+|    |    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    \--- androidx.collection:collection:1.0.0 -> 1.1.0
+|    |    |    |         \--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.8.22 -> 1.9.24 (*)
+|    |    +--- androidx.lifecycle:lifecycle-runtime:2.5.1 -> 2.6.2 (*)
+|    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.5.1 -> 2.6.2
+|    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-runtime:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2 (c)
+|    |    |    \--- androidx.lifecycle:lifecycle-livedata:2.6.2 (c)
+|    |    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1 -> 2.6.2
+|    |    |    +--- androidx.annotation:annotation:1.0.0 -> 1.6.0 (*)
+|    |    |    +--- androidx.core:core-ktx:1.2.0 -> 1.13.1
+|    |    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    +--- androidx.core:core:1.13.1 (*)
+|    |    |    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.8.22 -> 1.9.24 (*)
+|    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2
+|    |    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2 (*)
+|    |    |    |    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-runtime:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2 (c)
+|    |    |    |    \--- androidx.lifecycle:lifecycle-livedata:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.6.2 (*)
+|    |    |    +--- androidx.savedstate:savedstate:1.2.1
+|    |    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    +--- org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4 -> 1.7.1 (*)
+|    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-runtime:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.6.2 (c)
+|    |    |    \--- androidx.lifecycle:lifecycle-livedata:2.6.2 (c)
+|    |    +--- androidx.savedstate:savedstate:1.2.0 -> 1.2.1 (*)
+|    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.6.21 -> 1.9.24 (*)
+|    +--- androidx.annotation:annotation:1.2.0 -> 1.6.0 (*)
+|    +--- androidx.annotation:annotation-experimental:1.3.1 -> 1.4.0 (*)
+|    +--- androidx.fragment:fragment:1.5.1
+|    |    +--- androidx.activity:activity:1.5.1 (*)
+|    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    +--- androidx.annotation:annotation-experimental:1.0.0 -> 1.4.0 (*)
+|    |    +--- androidx.collection:collection:1.1.0 (*)
+|    |    +--- androidx.core:core-ktx:1.2.0 -> 1.13.1 (*)
+|    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.5.1 -> 2.6.2 (*)
+|    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.5.1 -> 2.6.2 (*)
+|    |    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1 -> 2.6.2 (*)
+|    |    +--- androidx.loader:loader:1.0.0
+|    |    |    +--- androidx.annotation:annotation:1.0.0 -> 1.6.0 (*)
+|    |    |    +--- androidx.core:core:1.0.0 -> 1.13.1 (*)
+|    |    |    +--- androidx.lifecycle:lifecycle-livedata:2.0.0 -> 2.6.2
+|    |    |    |    +--- androidx.arch.core:core-runtime:2.1.0 -> 2.2.0
+|    |    |    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    |    \--- androidx.arch.core:core-common:2.2.0 (*)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2 (*)
+|    |    |    |    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-runtime:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.6.2 (c)
+|    |    |    |    \--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2 (c)
+|    |    |    \--- androidx.lifecycle:lifecycle-viewmodel:2.0.0 -> 2.6.2 (*)
+|    |    +--- androidx.savedstate:savedstate:1.2.0 -> 1.2.1 (*)
+|    |    +--- androidx.viewpager:viewpager:1.0.0
+|    |    |    +--- androidx.annotation:annotation:1.0.0 -> 1.6.0 (*)
+|    |    |    +--- androidx.core:core:1.0.0 -> 1.13.1 (*)
+|    |    |    \--- androidx.customview:customview:1.0.0
+|    |    |         +--- androidx.annotation:annotation:1.0.0 -> 1.6.0 (*)
+|    |    |         \--- androidx.core:core:1.0.0 -> 1.13.1 (*)
+|    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.6.21 -> 1.9.24 (*)
+|    +--- androidx.lifecycle:lifecycle-common:2.5.1 -> 2.6.2 (*)
+|    +--- androidx.lifecycle:lifecycle-viewmodel:2.5.1 -> 2.6.2 (*)
+|    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1 -> 2.6.2 (*)
+|    +--- androidx.savedstate:savedstate:1.2.0 -> 1.2.1 (*)
+|    +--- javax.inject:javax.inject:1
+|    \--- org.jetbrains.kotlin:kotlin-stdlib:1.9.20 -> 1.9.24 (*)
++--- com.google.dagger:dagger:2.51.1 (*)
++--- com.google.dagger:hilt-core:2.51.1 (*)
++--- org.jetbrains.kotlin:kotlin-stdlib:1.9.24 (*)
++--- androidx.core:core-ktx:1.13.1 (*)
++--- androidx.room:room-runtime:2.6.1
+|    +--- androidx.room:room-common:2.6.1
+|    |    +--- androidx.annotation:annotation:1.3.0 -> 1.6.0 (*)
+|    |    +--- org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22 (*)
+|    |    +--- androidx.room:room-ktx:2.6.1 (c)
+|    |    \--- androidx.room:room-runtime:2.6.1 (c)
+|    +--- androidx.sqlite:sqlite:2.4.0
+|    |    +--- androidx.annotation:annotation:1.0.0 -> 1.6.0 (*)
+|    |    \--- androidx.sqlite:sqlite-framework:2.4.0 (c)
+|    +--- androidx.sqlite:sqlite-framework:2.4.0
+|    |    +--- androidx.annotation:annotation:1.2.0 -> 1.6.0 (*)
+|    |    +--- androidx.sqlite:sqlite:2.4.0 (*)
+|    |    \--- androidx.sqlite:sqlite:2.4.0 (c)
+|    +--- androidx.room:room-common:2.6.1 (c)
+|    \--- androidx.room:room-ktx:2.6.1 (c)
++--- androidx.room:room-ktx:2.6.1
+|    +--- androidx.room:room-common:2.6.1 (*)
+|    +--- androidx.room:room-runtime:2.6.1 (*)
+|    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.22 -> 1.9.24 (*)
+|    +--- org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.1 (*)
+|    +--- androidx.room:room-common:2.6.1 (c)
+|    \--- androidx.room:room-runtime:2.6.1 (c)
++--- com.google.dagger:hilt-android:{strictly 2.51.1} -> 2.51.1 (c)
++--- com.google.dagger:dagger:{strictly 2.51.1} -> 2.51.1 (c)
++--- com.google.dagger:hilt-core:{strictly 2.51.1} -> 2.51.1 (c)
++--- org.jetbrains.kotlin:kotlin-stdlib:{strictly 1.9.24} -> 1.9.24 (c)
++--- androidx.core:core-ktx:{strictly 1.13.1} -> 1.13.1 (c)
++--- androidx.room:room-runtime:{strictly 2.6.1} -> 2.6.1 (c)
++--- androidx.room:room-ktx:{strictly 2.6.1} -> 2.6.1 (c)
++--- com.google.dagger:dagger-lint-aar:{strictly 2.51.1} -> 2.51.1 (c)
++--- com.google.code.findbugs:jsr305:{strictly 3.0.2} -> 3.0.2 (c)
++--- androidx.activity:activity:{strictly 1.5.1} -> 1.5.1 (c)
++--- androidx.annotation:annotation:{strictly 1.6.0} -> 1.6.0 (c)
++--- androidx.annotation:annotation-experimental:{strictly 1.4.0} -> 1.4.0 (c)
++--- androidx.fragment:fragment:{strictly 1.5.1} -> 1.5.1 (c)
++--- androidx.lifecycle:lifecycle-common:{strictly 2.6.2} -> 2.6.2 (c)
++--- androidx.lifecycle:lifecycle-viewmodel:{strictly 2.6.2} -> 2.6.2 (c)
++--- androidx.lifecycle:lifecycle-viewmodel-savedstate:{strictly 2.6.2} -> 2.6.2 (c)
++--- androidx.savedstate:savedstate:{strictly 1.2.1} -> 1.2.1 (c)
++--- javax.inject:javax.inject:{strictly 1} -> 1 (c)
++--- org.jetbrains:annotations:{strictly 23.0.0} -> 23.0.0 (c)
++--- androidx.core:core:{strictly 1.13.1} -> 1.13.1 (c)
++--- androidx.room:room-common:{strictly 2.6.1} -> 2.6.1 (c)
++--- androidx.sqlite:sqlite:{strictly 2.4.0} -> 2.4.0 (c)
++--- androidx.sqlite:sqlite-framework:{strictly 2.4.0} -> 2.4.0 (c)
++--- org.jetbrains.kotlinx:kotlinx-coroutines-android:{strictly 1.7.1} -> 1.7.1 (c)
++--- androidx.lifecycle:lifecycle-runtime:{strictly 2.6.2} -> 2.6.2 (c)
++--- androidx.annotation:annotation-jvm:{strictly 1.6.0} -> 1.6.0 (c)
++--- androidx.collection:collection:{strictly 1.1.0} -> 1.1.0 (c)
++--- androidx.lifecycle:lifecycle-livedata-core:{strictly 2.6.2} -> 2.6.2 (c)
++--- androidx.loader:loader:{strictly 1.0.0} -> 1.0.0 (c)
++--- androidx.viewpager:viewpager:{strictly 1.0.0} -> 1.0.0 (c)
++--- androidx.versionedparcelable:versionedparcelable:{strictly 1.1.1} -> 1.1.1 (c)
++--- org.jetbrains.kotlin:kotlin-stdlib-jdk8:{strictly 1.8.22} -> 1.8.22 (c)
++--- org.jetbrains.kotlinx:kotlinx-coroutines-core:{strictly 1.7.1} -> 1.7.1 (c)
++--- org.jetbrains.kotlinx:kotlinx-coroutines-bom:{strictly 1.7.1} -> 1.7.1 (c)
++--- androidx.arch.core:core-common:{strictly 2.2.0} -> 2.2.0 (c)
++--- androidx.lifecycle:lifecycle-livedata:{strictly 2.6.2} -> 2.6.2 (c)
++--- androidx.customview:customview:{strictly 1.0.0} -> 1.0.0 (c)
++--- org.jetbrains.kotlin:kotlin-stdlib-jdk7:{strictly 1.8.22} -> 1.8.22 (c)
++--- org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:{strictly 1.7.1} -> 1.7.1 (c)
++--- androidx.arch.core:core-runtime:{strictly 2.2.0} -> 2.2.0 (c)
+\--- org.jetbrains.kotlin:kotlin-stdlib-common:{strictly 1.9.24} -> 1.9.24 (c)
+
+(c) - A dependency constraint, not a dependency. The dependency affected by the constraint occurs elsewhere in the tree.
+(*) - Indicates repeated occurrences of a transitive dependency subtree. Gradle expands transitive dependency subtrees only once per project; repeat occurrences only display the root of the subtree, followed by this annotation.
+
+A web-based, searchable dependency report is available by adding the --scan option.
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_6-1798009813432.json
+
+BUILD SUCCESSFUL in 2s
+1 actionable task: 1 executed
+
+> Task :data:battery:dependencies
+
+------------------------------------------------------------
+Project ':data:battery'
+------------------------------------------------------------
+
+debugCompileClasspath - Compile classpath for /debug.
++--- com.google.dagger:hilt-android:2.51.1
+|    +--- com.google.dagger:dagger:2.51.1
+|    |    \--- javax.inject:javax.inject:1
+|    +--- com.google.dagger:dagger-lint-aar:2.51.1
+|    +--- com.google.dagger:hilt-core:2.51.1
+|    |    +--- com.google.dagger:dagger:2.51.1 (*)
+|    |    +--- com.google.code.findbugs:jsr305:3.0.2
+|    |    \--- javax.inject:javax.inject:1
+|    +--- com.google.code.findbugs:jsr305:3.0.2
+|    +--- androidx.activity:activity:1.5.1
+|    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0
+|    |    |    \--- androidx.annotation:annotation-jvm:1.6.0
+|    |    |         \--- org.jetbrains.kotlin:kotlin-stdlib:1.8.0 -> 1.9.24
+|    |    |              \--- org.jetbrains:annotations:13.0 -> 23.0.0
+|    |    +--- androidx.core:core:1.8.0 -> 1.13.1
+|    |    |    +--- androidx.annotation:annotation:1.6.0 (*)
+|    |    |    +--- androidx.annotation:annotation-experimental:1.4.0
+|    |    |    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.7.10 -> 1.9.24 (*)
+|    |    |    +--- androidx.lifecycle:lifecycle-runtime:2.6.2
+|    |    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    +--- androidx.arch.core:core-common:2.2.0
+|    |    |    |    |    \--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2
+|    |    |    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    |    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    |    |    +--- org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4 -> 1.8.1
+|    |    |    |    |    |    +--- org.jetbrains.kotlinx:kotlinx-coroutines-core:1.8.1
+|    |    |    |    |    |    |    \--- org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.8.1
+|    |    |    |    |    |    |         +--- org.jetbrains:annotations:23.0.0
+|    |    |    |    |    |    |         +--- org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.8.1
+|    |    |    |    |    |    |         |    +--- org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1 (c)
+|    |    |    |    |    |    |         |    +--- org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.8.1 (c)
+|    |    |    |    |    |    |         |    \--- org.jetbrains.kotlinx:kotlinx-coroutines-core:1.8.1 (c)
+|    |    |    |    |    |    |         \--- org.jetbrains.kotlin:kotlin-stdlib:1.9.21 -> 1.9.24 (*)
+|    |    |    |    |    |    +--- org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.8.1 (*)
+|    |    |    |    |    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.9.21 -> 1.9.24 (*)
+|    |    |    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2 (c)
+|    |    |    |    |    +--- androidx.lifecycle:lifecycle-runtime:2.6.2 (c)
+|    |    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.6.2 (c)
+|    |    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2 (c)
+|    |    |    |    |    \--- androidx.lifecycle:lifecycle-livedata:2.6.2 (c)
+|    |    |    |    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2 (c)
+|    |    |    |    \--- androidx.lifecycle:lifecycle-livedata:2.6.2 (c)
+|    |    |    +--- androidx.versionedparcelable:versionedparcelable:1.1.1
+|    |    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    \--- androidx.collection:collection:1.0.0 -> 1.1.0
+|    |    |    |         \--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.8.22 -> 1.9.24 (*)
+|    |    +--- androidx.lifecycle:lifecycle-runtime:2.5.1 -> 2.6.2 (*)
+|    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.5.1 -> 2.6.2
+|    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-runtime:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2 (c)
+|    |    |    \--- androidx.lifecycle:lifecycle-livedata:2.6.2 (c)
+|    |    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1 -> 2.6.2
+|    |    |    +--- androidx.annotation:annotation:1.0.0 -> 1.6.0 (*)
+|    |    |    +--- androidx.core:core-ktx:1.2.0 -> 1.13.1
+|    |    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    +--- androidx.core:core:1.13.1 (*)
+|    |    |    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.8.22 -> 1.9.24 (*)
+|    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2
+|    |    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2 (*)
+|    |    |    |    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-runtime:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2 (c)
+|    |    |    |    \--- androidx.lifecycle:lifecycle-livedata:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.6.2 (*)
+|    |    |    +--- androidx.savedstate:savedstate:1.2.1
+|    |    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    +--- org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4 -> 1.8.1 (*)
+|    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-runtime:2.6.2 (c)
+|    |    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.6.2 (c)
+|    |    |    \--- androidx.lifecycle:lifecycle-livedata:2.6.2 (c)
+|    |    +--- androidx.savedstate:savedstate:1.2.0 -> 1.2.1 (*)
+|    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.6.21 -> 1.9.24 (*)
+|    +--- androidx.annotation:annotation:1.2.0 -> 1.6.0 (*)
+|    +--- androidx.annotation:annotation-experimental:1.3.1 -> 1.4.0 (*)
+|    +--- androidx.fragment:fragment:1.5.1
+|    |    +--- androidx.activity:activity:1.5.1 (*)
+|    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    +--- androidx.annotation:annotation-experimental:1.0.0 -> 1.4.0 (*)
+|    |    +--- androidx.collection:collection:1.1.0 (*)
+|    |    +--- androidx.core:core-ktx:1.2.0 -> 1.13.1 (*)
+|    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.5.1 -> 2.6.2 (*)
+|    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.5.1 -> 2.6.2 (*)
+|    |    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1 -> 2.6.2 (*)
+|    |    +--- androidx.loader:loader:1.0.0
+|    |    |    +--- androidx.annotation:annotation:1.0.0 -> 1.6.0 (*)
+|    |    |    +--- androidx.core:core:1.0.0 -> 1.13.1 (*)
+|    |    |    +--- androidx.lifecycle:lifecycle-livedata:2.0.0 -> 2.6.2
+|    |    |    |    +--- androidx.arch.core:core-runtime:2.1.0 -> 2.2.0
+|    |    |    |    |    +--- androidx.annotation:annotation:1.1.0 -> 1.6.0 (*)
+|    |    |    |    |    \--- androidx.arch.core:core-common:2.2.0 (*)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2 (*)
+|    |    |    |    +--- org.jetbrains.kotlin:kotlin-stdlib:1.8.10 -> 1.9.24 (*)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-common:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-livedata-core:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-runtime:2.6.2 (c)
+|    |    |    |    +--- androidx.lifecycle:lifecycle-viewmodel:2.6.2 (c)
+|    |    |    |    \--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2 (c)
+|    |    |    \--- androidx.lifecycle:lifecycle-viewmodel:2.0.0 -> 2.6.2 (*)
+|    |    +--- androidx.savedstate:savedstate:1.2.0 -> 1.2.1 (*)
+|    |    +--- androidx.viewpager:viewpager:1.0.0
+|    |    |    +--- androidx.annotation:annotation:1.0.0 -> 1.6.0 (*)
+|    |    |    +--- androidx.core:core:1.0.0 -> 1.13.1 (*)
+|    |    |    \--- androidx.customview:customview:1.0.0
+|    |    |         +--- androidx.annotation:annotation:1.0.0 -> 1.6.0 (*)
+|    |    |         \--- androidx.core:core:1.0.0 -> 1.13.1 (*)
+|    |    \--- org.jetbrains.kotlin:kotlin-stdlib:1.6.21 -> 1.9.24 (*)
+|    +--- androidx.lifecycle:lifecycle-common:2.5.1 -> 2.6.2 (*)
+|    +--- androidx.lifecycle:lifecycle-viewmodel:2.5.1 -> 2.6.2 (*)
+|    +--- androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1 -> 2.6.2 (*)
+|    +--- androidx.savedstate:savedstate:1.2.0 -> 1.2.1 (*)
+|    +--- javax.inject:javax.inject:1
+|    \--- org.jetbrains.kotlin:kotlin-stdlib:1.9.20 -> 1.9.24 (*)
++--- com.google.dagger:dagger:2.51.1 (*)
++--- com.google.dagger:hilt-core:2.51.1 (*)
++--- org.jetbrains.kotlin:kotlin-stdlib:1.9.24 (*)
++--- project :core:model
+|    \--- org.jetbrains.kotlin:kotlin-stdlib:1.9.24 (*)
++--- project :core:common
+|    \--- org.jetbrains.kotlin:kotlin-stdlib:1.9.24 (*)
++--- project :domain
+|    \--- org.jetbrains.kotlin:kotlin-stdlib:1.9.24 (*)
++--- androidx.core:core-ktx:1.13.1 (*)
++--- org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1 (*)
++--- com.google.dagger:hilt-android:{strictly 2.51.1} -> 2.51.1 (c)
++--- com.google.dagger:dagger:{strictly 2.51.1} -> 2.51.1 (c)
++--- com.google.dagger:hilt-core:{strictly 2.51.1} -> 2.51.1 (c)
++--- org.jetbrains.kotlin:kotlin-stdlib:{strictly 1.9.24} -> 1.9.24 (c)
++--- org.jetbrains.kotlinx:kotlinx-coroutines-android:{strictly 1.8.1} -> 1.8.1 (c)
++--- androidx.core:core-ktx:{strictly 1.13.1} -> 1.13.1 (c)
++--- com.google.dagger:dagger-lint-aar:{strictly 2.51.1} -> 2.51.1 (c)
++--- com.google.code.findbugs:jsr305:{strictly 3.0.2} -> 3.0.2 (c)
++--- androidx.activity:activity:{strictly 1.5.1} -> 1.5.1 (c)
++--- androidx.annotation:annotation:{strictly 1.6.0} -> 1.6.0 (c)
++--- androidx.annotation:annotation-experimental:{strictly 1.4.0} -> 1.4.0 (c)
++--- androidx.fragment:fragment:{strictly 1.5.1} -> 1.5.1 (c)
++--- androidx.lifecycle:lifecycle-common:{strictly 2.6.2} -> 2.6.2 (c)
++--- androidx.lifecycle:lifecycle-viewmodel:{strictly 2.6.2} -> 2.6.2 (c)
++--- androidx.lifecycle:lifecycle-viewmodel-savedstate:{strictly 2.6.2} -> 2.6.2 (c)
++--- androidx.savedstate:savedstate:{strictly 1.2.1} -> 1.2.1 (c)
++--- javax.inject:javax.inject:{strictly 1} -> 1 (c)
++--- org.jetbrains:annotations:{strictly 23.0.0} -> 23.0.0 (c)
++--- androidx.core:core:{strictly 1.13.1} -> 1.13.1 (c)
++--- org.jetbrains.kotlinx:kotlinx-coroutines-core:{strictly 1.8.1} -> 1.8.1 (c)
++--- org.jetbrains.kotlinx:kotlinx-coroutines-bom:{strictly 1.8.1} -> 1.8.1 (c)
++--- androidx.lifecycle:lifecycle-runtime:{strictly 2.6.2} -> 2.6.2 (c)
++--- androidx.annotation:annotation-jvm:{strictly 1.6.0} -> 1.6.0 (c)
++--- androidx.collection:collection:{strictly 1.1.0} -> 1.1.0 (c)
++--- androidx.lifecycle:lifecycle-livedata-core:{strictly 2.6.2} -> 2.6.2 (c)
++--- androidx.loader:loader:{strictly 1.0.0} -> 1.0.0 (c)
++--- androidx.viewpager:viewpager:{strictly 1.0.0} -> 1.0.0 (c)
++--- androidx.versionedparcelable:versionedparcelable:{strictly 1.1.1} -> 1.1.1 (c)
++--- org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:{strictly 1.8.1} -> 1.8.1 (c)
++--- androidx.arch.core:core-common:{strictly 2.2.0} -> 2.2.0 (c)
++--- androidx.lifecycle:lifecycle-livedata:{strictly 2.6.2} -> 2.6.2 (c)
++--- androidx.customview:customview:{strictly 1.0.0} -> 1.0.0 (c)
+\--- androidx.arch.core:core-runtime:{strictly 2.2.0} -> 2.2.0 (c)
+
+(c) - A dependency constraint, not a dependency. The dependency affected by the constraint occurs elsewhere in the tree.
+(*) - Indicates repeated occurrences of a transitive dependency subtree. Gradle expands transitive dependency subtrees only once per project; repeat occurrences only display the root of the subtree, followed by this annotation.
+
+A web-based, searchable dependency report is available by adding the --scan option.
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_6-1798009816087.json
+
+BUILD SUCCESSFUL in 2s
+1 actionable task: 1 executed
+===== HILT ARTIFACTS IN GRADLE CACHE =====
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger.hilt.android
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger.hilt.android/com.google.dagger.hilt.android.gradle.plugin
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/androidx.hilt
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/androidx.hilt/hilt-navigation
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/androidx.hilt/hilt-navigation-compose
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger/hilt-android-compiler
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger/dagger
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger/hilt-android
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger/dagger-lint-aar
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger/dagger-compiler
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger/hilt-android-gradle-plugin
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger/hilt-core
+/home/runner/.gradle/caches/modules-2/metadata-2.106/descriptors/com.google.dagger/dagger-spi
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger.hilt.android
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger.hilt.android/com.google.dagger.hilt.android.gradle.plugin
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger.hilt.android/com.google.dagger.hilt.android.gradle.plugin/2.51.1/c2aeb646856186b040d471b331abf0dc09f11b76/com.google.dagger.hilt.android.gradle.plugin-2.51.1.pom
+/home/runner/.gradle/caches/modules-2/files-2.1/androidx.hilt
+/home/runner/.gradle/caches/modules-2/files-2.1/androidx.hilt/hilt-navigation
+/home/runner/.gradle/caches/modules-2/files-2.1/androidx.hilt/hilt-navigation/1.2.0/5ab6f6b8ec4c8acc8098b4b0d8750ed8c3d97f27/hilt-navigation-1.2.0.pom
+/home/runner/.gradle/caches/modules-2/files-2.1/androidx.hilt/hilt-navigation/1.2.0/172a6ed851b46928d0dc290f2f82e356b63ed523/hilt-navigation-1.2.0.aar
+/home/runner/.gradle/caches/modules-2/files-2.1/androidx.hilt/hilt-navigation/1.2.0/670e502e31364d29c1a82697d4c0aeb4b6c4d62b/hilt-navigation-1.2.0.module
+/home/runner/.gradle/caches/modules-2/files-2.1/androidx.hilt/hilt-navigation-compose
+/home/runner/.gradle/caches/modules-2/files-2.1/androidx.hilt/hilt-navigation-compose/1.2.0/d54c5166aca7bdaa595a8b952ff4d9d19a5ada10/hilt-navigation-compose-1.2.0.aar
+/home/runner/.gradle/caches/modules-2/files-2.1/androidx.hilt/hilt-navigation-compose/1.2.0/9fd4b36fad11d99a4c1d6512d872e0383061ead7/hilt-navigation-compose-1.2.0.module
+/home/runner/.gradle/caches/modules-2/files-2.1/androidx.hilt/hilt-navigation-compose/1.2.0/43fd39a46c56bce51ae05ba9d52f45aa64d175f2/hilt-navigation-compose-1.2.0.pom
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android-compiler
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android-compiler/2.51.1/ebdb672a80b51733bfb90b5e4adce43e628d3ee/hilt-android-compiler-2.51.1.pom
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android-compiler/2.51.1/831b8d0bf7e390f81f7ac8d796aaca981f27c61e/hilt-android-compiler-2.51.1.jar
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.28.3/10d83810ef9e19714116ed518896c90c6606d633/dagger-2.28.3.jar
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.28.3/6a11b6b6db0c740dbd150e11f54c6f219fdc2891/dagger-2.28.3.pom
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/e9e446576707ca1d83352afec198e94226f0adc3/dagger-2.51.1.pom
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android/2.51.1/6fa933e0455104ea941d926d24b9ab7c6ef49394/hilt-android-2.51.1.aar
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android/2.51.1/e584162c15d5c1e1ffd0fc36a028583603552c15/hilt-android-2.51.1.pom
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger-lint-aar
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger-lint-aar/2.51.1/3260440fc22874184acde6cbfbcdd18d034fb279/dagger-lint-aar-2.51.1.pom
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger-lint-aar/2.51.1/678bbb6ba786bbb8e51ee5573a7c90e047fa72af/dagger-lint-aar-2.51.1.aar
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger-compiler
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger-compiler/2.51.1/7c0432e02526ede1a83dfc0c8e50d4e611269ab0/dagger-compiler-2.51.1.pom
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger-compiler/2.51.1/659d3b557b1a693168f7dcab6295a64e4bcf7df4/dagger-compiler-2.51.1.jar
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android-gradle-plugin
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android-gradle-plugin/2.51.1/381435c6471f612c4645720260dfa828e3133cdf/hilt-android-gradle-plugin-2.51.1.pom
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android-gradle-plugin/2.51.1/e87938d35051b278708c2c1d456665cc7341ff01/hilt-android-gradle-plugin-2.51.1.jar
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/60c220ba3e125e4fd1a130e5748336fefaf4237d/hilt-core-2.51.1.pom
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger-spi
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger-spi/2.51.1/72a4556260ff76bb1e33a5a83befe5260563429e/dagger-spi-2.51.1.pom
+/home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger-spi/2.51.1/76253c53aadb8ac37b5348f65f62426de26c6d1f/dagger-spi-2.51.1.jar
