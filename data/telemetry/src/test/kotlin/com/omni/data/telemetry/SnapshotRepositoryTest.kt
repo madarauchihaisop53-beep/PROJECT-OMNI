@@ -33,10 +33,15 @@ private class FakeSnapshotDao : SnapshotDao {
     private val latestFlow = MutableStateFlow<SnapshotEntity?>(null)
     private var nextId = 1L
 
+    private fun newestOrNull(): SnapshotEntity? =
+        rows.maxWithOrNull(
+            compareBy<SnapshotEntity> { it.timestampEpochMs }.thenBy { it.id }
+        )
+
     override suspend fun insert(entity: SnapshotEntity): Long {
         val stored = entity.copy(id = nextId++)
         rows += stored
-        latestFlow.value = rows.maxByOrNull { it.timestampEpochMs to it.id }
+        latestFlow.value = newestOrNull()
         return stored.id
     }
 
@@ -50,13 +55,13 @@ private class FakeSnapshotDao : SnapshotDao {
 
     override suspend fun deleteOlderThan(olderThanEpochMs: Long) {
         rows.removeAll { it.timestampEpochMs < olderThanEpochMs }
-        latestFlow.value = rows.maxByOrNull { it.timestampEpochMs to it.id }
+        latestFlow.value = newestOrNull()
     }
 
     override suspend fun trimToLatest(keepLatest: Int) {
         val keep = latest(keepLatest).map { it.id }.toSet()
         rows.removeAll { it.id !in keep }
-        latestFlow.value = rows.maxByOrNull { it.timestampEpochMs to it.id }
+        latestFlow.value = newestOrNull()
     }
 }
 
@@ -142,9 +147,10 @@ class SnapshotRepositoryTest {
 
         val latest = repo.observeLatestSnapshot().first()
         assertEquals(snapshot.id, latest?.id)
-        assertEquals(66.0, latest?.battery.percent.value!!, 0.001)
-        assertEquals("TestPhone X1", latest?.device.model.value)
-        assertEquals(75.0, latest?.storage.usedPercent.value!!, 0.001)
+        val restored = latest ?: throw AssertionError("expected a persisted snapshot")
+        assertEquals(66.0, restored.battery.percent.value!!, 0.001)
+        assertEquals("TestPhone X1", restored.device.model.value)
+        assertEquals(75.0, restored.storage.usedPercent.value!!, 0.001)
     }
 
     @Test
