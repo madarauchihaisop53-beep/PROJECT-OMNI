@@ -76,6 +76,7 @@ jobs:
       - name: Publish build diagnostics to branch (temporary)
         if: failure()
         run: |
+          set +e
           mkdir -p ci-diagnostics
           {
             echo "Workflow run: ${GITHUB_RUN_ID} for ${GITHUB_SHA} on ${GITHUB_REF_NAME}"
