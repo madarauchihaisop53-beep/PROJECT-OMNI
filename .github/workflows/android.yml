@@ -53,10 +53,13 @@ jobs:
           java -version
           ./gradlew --version
 
+      - name: Clear artifact transform cache
+        run: rm -rf ~/.gradle/caches/transforms-*
+
       - name: Resolve dependencies and assemble debug APK
         run: |
           set -o pipefail
-          ./gradlew :app:assembleDebug --no-build-cache --stacktrace 2>&1 | tee /tmp/assemble.log
+          ./gradlew :app:assembleDebug --no-build-cache -Pkotlin.incremental=false --stacktrace 2>&1 | tee /tmp/assemble.log
 
       - name: Run JVM unit tests (all modules)
         run: |
@@ -86,6 +89,20 @@ jobs:
           ./gradlew :data:battery:dependencies --configuration debugCompileClasspath >> ci-diagnostics/latest.log 2>&1 || true
           echo "===== COMPILE --info (dagger classpath lines) =====" >> ci-diagnostics/latest.log
           ./gradlew :core:database:compileDebugKotlin --no-build-cache --info 2>&1 | grep -i -E "dagger|hilt|classpath" | head -n 120 >> ci-diagnostics/latest.log || true
+          echo "===== JAR INTEGRITY =====" >> ci-diagnostics/latest.log
+          for j in dagger-2.51.1.jar hilt-core-2.51.1.jar; do
+            f=$(find ~/.gradle/caches/modules-2 -name "$j" | head -1)
+            echo "--- $j: $f" >> ci-diagnostics/latest.log
+            ls -la "$f" >> ci-diagnostics/latest.log 2>&1 || true
+            unzip -l "$f" 2>&1 | grep -E "com/google/dagger/(Module|Provides)|files|Archive" >> ci-diagnostics/latest.log || true
+          done
+          a=$(find ~/.gradle/caches/modules-2 -name "hilt-android-2.51.1.aar" | head -1)
+          echo "--- hilt-android aar: $a" >> ci-diagnostics/latest.log
+          ls -la "$a" >> ci-diagnostics/latest.log 2>&1 || true
+          unzip -l "$a" 2>&1 | head -20 >> ci-diagnostics/latest.log || true
+          echo "===== INFO COMPILE OUTCOME =====" >> ci-diagnostics/latest.log
+          ./gradlew :core:database:compileDebugKotlin --no-build-cache -Pkotlin.incremental=false > /tmp/info-compile.log 2>&1; echo "info compile exit: $?" >> ci-diagnostics/latest.log
+          tail -n 30 /tmp/info-compile.log >> ci-diagnostics/latest.log || true
           echo "===== HILT ARTIFACTS IN GRADLE CACHE =====" >> ci-diagnostics/latest.log
           find ~/.gradle/caches/modules-2 -iname "*hilt*" -o -iname "*dagger*" 2>/dev/null | head -n 60 >> ci-diagnostics/latest.log || true
           git config user.name "github-actions[bot]"
