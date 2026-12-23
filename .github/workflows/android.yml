@@ -73,6 +73,10 @@ jobs:
         if: success() && github.event_name == 'push'
         run: |
           set +e
+          # The schema file is written outside build/ by KSP, so a cached
+          # kspDebugKotlin task does not recreate it. Force re-execution.
+          rm -rf core/database/build core/database/schemas/*.json
+          ./gradlew :core:database:kspDebugKotlin --stacktrace
           mkdir -p core/database/schemas
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
