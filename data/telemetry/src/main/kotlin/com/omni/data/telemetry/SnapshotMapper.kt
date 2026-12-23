@@ -128,6 +128,13 @@ object SnapshotMapper {
 
         val build = MeasurementSource.BUILD_PROPERTIES
         val display = MeasurementSource.DISPLAY_METRICS
+        // Bind to locals first: public properties from another module cannot
+        // be smart-cast after a null check.
+        val restoredSdkInt = entity.androidSdkInt
+        val restoredAbis = entity.supportedAbis
+        val restoredScreenWidthPx = entity.screenWidthPx
+        val restoredScreenHeightPx = entity.screenHeightPx
+        val restoredScreenDensityDpi = entity.screenDensityDpi
         val device = DeviceInfo(
             manufacturer = text(entity.manufacturer, build),
             brand = text(entity.brand, build),
@@ -138,8 +145,8 @@ object SnapshotMapper {
             hardware = text(entity.hardware, build),
             board = text(entity.board, build),
             androidVersionRelease = text(entity.androidVersionRelease, build),
-            androidSdkInt = if (entity.androidSdkInt != null) {
-                TelemetryValue.available(entity.androidSdkInt, build, ts)
+            androidSdkInt = if (restoredSdkInt != null) {
+                TelemetryValue.available(restoredSdkInt, build, ts)
             } else {
                 TelemetryValue.unknown(build, ts)
             },
@@ -147,23 +154,23 @@ object SnapshotMapper {
             buildIncremental = text(entity.buildIncremental, build),
             buildCodename = text(entity.buildCodename, build),
             securityPatch = text(entity.securityPatch, build),
-            supportedAbis = if (!entity.supportedAbis.isNullOrEmpty()) {
-                TelemetryValue.available(entity.supportedAbis.split(","), build, ts)
+            supportedAbis = if (!restoredAbis.isNullOrEmpty()) {
+                TelemetryValue.available(restoredAbis.split(","), build, ts)
             } else {
                 TelemetryValue.unknown(build, ts)
             },
-            screenWidthPx = if (entity.screenWidthPx != null) {
-                TelemetryValue.available(entity.screenWidthPx, display, ts)
+            screenWidthPx = if (restoredScreenWidthPx != null) {
+                TelemetryValue.available(restoredScreenWidthPx, display, ts)
             } else {
                 TelemetryValue.unknown(display, ts)
             },
-            screenHeightPx = if (entity.screenHeightPx != null) {
-                TelemetryValue.available(entity.screenHeightPx, display, ts)
+            screenHeightPx = if (restoredScreenHeightPx != null) {
+                TelemetryValue.available(restoredScreenHeightPx, display, ts)
             } else {
                 TelemetryValue.unknown(display, ts)
             },
-            screenDensityDpi = if (entity.screenDensityDpi != null) {
-                TelemetryValue.available(entity.screenDensityDpi, display, ts)
+            screenDensityDpi = if (restoredScreenDensityDpi != null) {
+                TelemetryValue.available(restoredScreenDensityDpi, display, ts)
             } else {
                 TelemetryValue.unknown(display, ts)
             }
