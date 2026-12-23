@@ -8,10 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  # contents: write is required only by the temporary Room-schema bootstrap
-  # step below, which commits the generated schema JSON back to this branch.
-  # It is removed once schemas/1.json is committed to the repository.
-  contents: write
+  contents: read
 
 concurrency:
   group: android-${{ github.ref }}
@@ -53,14 +50,10 @@ jobs:
           ./gradlew --version
 
       - name: Resolve dependencies and assemble debug APK
-        run: |
-          set -o pipefail
-          ./gradlew :app:assembleDebug --stacktrace 2>&1 | tee /tmp/assemble.log
+        run: ./gradlew :app:assembleDebug --stacktrace
 
       - name: Run JVM unit tests (all modules)
-        run: |
-          set -o pipefail
-          ./gradlew testDebugUnitTest test --continue --stacktrace 2>&1 | tee /tmp/tests.log
+        run: ./gradlew testDebugUnitTest test --continue --stacktrace
 
       - name: Android Lint (report; non-blocking in Phase 1)
         # Lint findings are uploaded as an artifact for review. They do not
@@ -68,25 +61,6 @@ jobs:
         # unit tests + assembly above are the blocking gates.
         continue-on-error: true
         run: ./gradlew :app:lintDebug --stacktrace
-
-      - name: Commit generated Room schema (temporary bootstrap)
-        if: success() && github.event_name == 'push'
-        run: |
-          set +e
-          # The schema file is written outside build/ by KSP, so a cached
-          # kspDebugKotlin task does not recreate it. Force re-execution.
-          rm -rf core/database/build core/database/schemas/*.json
-          ./gradlew :core:database:kspDebugKotlin --no-build-cache --stacktrace
-          mkdir -p core/database/schemas
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add core/database/schemas
-          if git diff --cached --quiet; then
-            echo "Room schema unchanged."
-            exit 0
-          fi
-          git commit -m "Add generated Room schema v1 [skip ci]"
-          git push origin HEAD:${GITHUB_REF_NAME}
 
       - name: Upload debug APK
         if: success()
