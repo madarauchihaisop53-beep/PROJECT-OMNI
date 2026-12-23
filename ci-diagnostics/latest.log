@@ -1,60 +1,60 @@
-Workflow run: 51275166950 for e4ad88566085e95086683c41cc9c02e1d797cf8b on arena/6b2a1d97-project-omni
+Workflow run: 51275583905 for 7a482ce65ee20b7097f559240a52080dc5037025 on arena/6b2a1d97-project-omni
 ===== ASSEMBLE LOG (tail) =====
 Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :app:preBuild UP-TO-DATE
 > Task :app:preDebugBuild UP-TO-DATE
 > Task :core:common:checkKotlinGradlePluginConfigurationErrors
-> Task :domain:checkKotlinGradlePluginConfigurationErrors
 > Task :core:model:checkKotlinGradlePluginConfigurationErrors
+> Task :domain:checkKotlinGradlePluginConfigurationErrors
 > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
 > Task :app:checkKotlinGradlePluginConfigurationErrors
-> Task :domain:processResources NO-SOURCE
 > Task :core:common:processResources NO-SOURCE
+> Task :core:database:preBuild UP-TO-DATE
 > Task :core:designsystem:preBuild UP-TO-DATE
 > Task :core:designsystem:preDebugBuild UP-TO-DATE
-> Task :core:database:preBuild UP-TO-DATE
-> Task :data:battery:preBuild UP-TO-DATE
+> Task :domain:processResources NO-SOURCE
 > Task :core:database:preDebugBuild UP-TO-DATE
+> Task :data:battery:preBuild UP-TO-DATE
 > Task :data:battery:preDebugBuild UP-TO-DATE
 > Task :core:designsystem:writeDebugAarMetadata
 > Task :core:database:writeDebugAarMetadata
-> Task :data:battery:writeDebugAarMetadata
 > Task :data:device:preBuild UP-TO-DATE
-> Task :data:device:preDebugBuild UP-TO-DATE
+> Task :data:battery:writeDebugAarMetadata
 > Task :data:storage:preBuild UP-TO-DATE
+> Task :data:device:preDebugBuild UP-TO-DATE
 > Task :data:storage:preDebugBuild UP-TO-DATE
 > Task :data:telemetry:preBuild UP-TO-DATE
 > Task :data:telemetry:preDebugBuild UP-TO-DATE
 > Task :data:device:writeDebugAarMetadata
-> Task :feature:assistant:preBuild UP-TO-DATE
-> Task :feature:assistant:preDebugBuild UP-TO-DATE
 > Task :data:storage:writeDebugAarMetadata
-> Task :feature:battery:preBuild UP-TO-DATE
 > Task :data:telemetry:writeDebugAarMetadata
-> Task :feature:battery:preDebugBuild UP-TO-DATE
+> Task :feature:assistant:preBuild UP-TO-DATE
 > Task :feature:dashboard:preBuild UP-TO-DATE
+> Task :feature:battery:preBuild UP-TO-DATE
+> Task :feature:battery:preDebugBuild UP-TO-DATE
+> Task :feature:assistant:preDebugBuild UP-TO-DATE
 > Task :feature:dashboard:preDebugBuild UP-TO-DATE
-> Task :feature:battery:writeDebugAarMetadata
-> Task :feature:device:preBuild UP-TO-DATE
-> Task :feature:device:preDebugBuild UP-TO-DATE
+> Task :feature:dashboard:writeDebugAarMetadata
 > Task :feature:assistant:writeDebugAarMetadata
+> Task :feature:battery:writeDebugAarMetadata
 > Task :feature:performance:preBuild UP-TO-DATE
 > Task :feature:performance:preDebugBuild UP-TO-DATE
-> Task :feature:dashboard:writeDebugAarMetadata
+> Task :feature:device:preBuild UP-TO-DATE
+> Task :feature:device:preDebugBuild UP-TO-DATE
 > Task :feature:storage:preBuild UP-TO-DATE
 > Task :feature:storage:preDebugBuild UP-TO-DATE
-> Task :feature:performance:writeDebugAarMetadata
-> Task :feature:device:writeDebugAarMetadata
 > Task :feature:storage:writeDebugAarMetadata
+> Task :feature:device:writeDebugAarMetadata
+> Task :feature:performance:writeDebugAarMetadata
 > Task :core:database:generateDebugResValues
-> Task :core:designsystem:generateDebugResValues
 > Task :app:generateDebugResValues
+> Task :core:designsystem:generateDebugResValues
 > Task :core:database:generateDebugResources
-> Task :core:designsystem:generateDebugResources
-> Task :core:designsystem:packageDebugResources
+> Task :core:designsystem:generateDebugResources FROM-CACHE
 > Task :core:database:packageDebugResources
-> Task :data:battery:generateDebugResValues FROM-CACHE
+> Task :core:designsystem:packageDebugResources
 > Task :data:device:generateDebugResValues FROM-CACHE
+> Task :data:battery:generateDebugResValues FROM-CACHE
 > Task :data:battery:generateDebugResources FROM-CACHE
 > Task :data:device:generateDebugResources FROM-CACHE
 > Task :data:battery:packageDebugResources
@@ -67,84 +67,84 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :data:storage:packageDebugResources
 > Task :feature:battery:generateDebugResValues FROM-CACHE
 > Task :feature:assistant:generateDebugResValues FROM-CACHE
-> Task :feature:battery:generateDebugResources FROM-CACHE
 > Task :feature:assistant:generateDebugResources FROM-CACHE
-> Task :feature:battery:packageDebugResources
+> Task :feature:battery:generateDebugResources FROM-CACHE
 > Task :feature:assistant:packageDebugResources
+> Task :feature:battery:packageDebugResources
 > Task :feature:device:generateDebugResValues FROM-CACHE
 > Task :feature:dashboard:generateDebugResValues FROM-CACHE
-> Task :feature:dashboard:generateDebugResources FROM-CACHE
 > Task :feature:device:generateDebugResources FROM-CACHE
+> Task :feature:dashboard:generateDebugResources FROM-CACHE
 > Task :feature:dashboard:packageDebugResources
 > Task :feature:device:packageDebugResources
 > Task :feature:storage:generateDebugResValues FROM-CACHE
 > Task :feature:performance:generateDebugResValues FROM-CACHE
-> Task :feature:storage:generateDebugResources FROM-CACHE
 > Task :feature:performance:generateDebugResources FROM-CACHE
+> Task :feature:storage:generateDebugResources FROM-CACHE
 > Task :feature:storage:packageDebugResources
 > Task :feature:performance:packageDebugResources
 > Task :core:designsystem:extractDeepLinksDebug
 > Task :core:database:extractDeepLinksDebug
-> Task :core:designsystem:processDebugManifest
-> Task :data:battery:extractDeepLinksDebug FROM-CACHE
 > Task :core:database:processDebugManifest
+> Task :data:battery:extractDeepLinksDebug FROM-CACHE
+> Task :core:designsystem:processDebugManifest
 > Task :data:device:extractDeepLinksDebug FROM-CACHE
 > Task :data:device:processDebugManifest
-> Task :data:battery:processDebugManifest
 > Task :data:storage:extractDeepLinksDebug FROM-CACHE
-> Task :data:telemetry:extractDeepLinksDebug FROM-CACHE
-> Task :data:telemetry:processDebugManifest
-> Task :feature:assistant:extractDeepLinksDebug FROM-CACHE
+> Task :data:battery:processDebugManifest
 > Task :data:storage:processDebugManifest
+> Task :data:telemetry:extractDeepLinksDebug FROM-CACHE
+> Task :feature:assistant:extractDeepLinksDebug FROM-CACHE
+> Task :data:telemetry:processDebugManifest
 > Task :feature:battery:extractDeepLinksDebug FROM-CACHE
 > Task :feature:assistant:processDebugManifest
-> Task :feature:battery:processDebugManifest
 > Task :feature:dashboard:extractDeepLinksDebug FROM-CACHE
-> Task :feature:device:extractDeepLinksDebug FROM-CACHE
-> Task :feature:device:processDebugManifest
 > Task :feature:dashboard:processDebugManifest
+> Task :feature:device:extractDeepLinksDebug FROM-CACHE
+> Task :feature:battery:processDebugManifest
+> Task :feature:device:processDebugManifest
 > Task :feature:performance:extractDeepLinksDebug FROM-CACHE
 > Task :feature:storage:extractDeepLinksDebug FROM-CACHE
 > Task :feature:storage:processDebugManifest
 > Task :feature:performance:processDebugManifest
 > Task :core:designsystem:compileDebugLibraryResources
 > Task :core:database:compileDebugLibraryResources
-> Task :core:database:parseDebugLocalResources
 > Task :core:designsystem:parseDebugLocalResources
+> Task :core:database:parseDebugLocalResources
 > Task :core:model:processResources NO-SOURCE
 > Task :core:designsystem:generateDebugRFile
 > Task :core:database:generateDebugRFile
 > Task :data:battery:compileDebugLibraryResources FROM-CACHE
 > Task :data:device:compileDebugLibraryResources FROM-CACHE
-> Task :data:battery:parseDebugLocalResources FROM-CACHE
 > Task :data:device:parseDebugLocalResources FROM-CACHE
-> Task :data:device:generateDebugRFile
+> Task :data:battery:parseDebugLocalResources FROM-CACHE
 > Task :data:battery:generateDebugRFile
-> Task :data:storage:compileDebugLibraryResources FROM-CACHE
+> Task :data:device:generateDebugRFile
 > Task :data:telemetry:compileDebugLibraryResources FROM-CACHE
-> Task :data:telemetry:parseDebugLocalResources FROM-CACHE
+> Task :data:storage:compileDebugLibraryResources FROM-CACHE
 > Task :data:storage:parseDebugLocalResources FROM-CACHE
+> Task :data:telemetry:parseDebugLocalResources FROM-CACHE
 > Task :data:telemetry:generateDebugRFile
-> Task :data:storage:generateDebugRFile
 > Task :feature:assistant:compileDebugLibraryResources FROM-CACHE
-> Task :feature:battery:compileDebugLibraryResources FROM-CACHE
 > Task :feature:assistant:parseDebugLocalResources FROM-CACHE
+> Task :data:storage:generateDebugRFile
+> Task :feature:battery:compileDebugLibraryResources FROM-CACHE
 > Task :feature:battery:parseDebugLocalResources FROM-CACHE
 > Task :feature:assistant:generateDebugRFile
-> Task :feature:battery:generateDebugRFile
 > Task :feature:dashboard:compileDebugLibraryResources FROM-CACHE
-> Task :feature:device:compileDebugLibraryResources FROM-CACHE
 > Task :feature:dashboard:parseDebugLocalResources FROM-CACHE
-> Task :feature:device:parseDebugLocalResources FROM-CACHE
-> Task :feature:device:generateDebugRFile
+> Task :feature:battery:generateDebugRFile
+> Task :feature:device:compileDebugLibraryResources FROM-CACHE
 > Task :feature:dashboard:generateDebugRFile
-> Task :feature:storage:compileDebugLibraryResources FROM-CACHE
+> Task :feature:device:parseDebugLocalResources FROM-CACHE
 > Task :feature:performance:compileDebugLibraryResources FROM-CACHE
 > Task :feature:performance:parseDebugLocalResources FROM-CACHE
+> Task :feature:device:generateDebugRFile
+> Task :feature:storage:compileDebugLibraryResources FROM-CACHE
 > Task :feature:storage:parseDebugLocalResources FROM-CACHE
-> Task :feature:performance:generateDebugRFile
-> Task :core:database:checkKotlinGradlePluginConfigurationErrors
 > Task :feature:storage:generateDebugRFile
+> Task :core:database:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:performance:generateDebugRFile
 > Task :core:designsystem:checkKotlinGradlePluginConfigurationErrors
 > Task :core:designsystem:javaPreCompileDebug
 > Task :data:battery:checkKotlinGradlePluginConfigurationErrors
@@ -251,15 +251,15 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :app:checkDebugAarMetadata
 > Task :app:mapDebugSourceSetPaths
 > Task :app:generateDebugResources
-> Task :core:common:compileKotlin
-> Task :core:common:compileJava NO-SOURCE
-> Task :core:common:classes UP-TO-DATE
-> Task :core:common:jar
 > Task :app:mergeDebugResources
 > Task :app:packageDebugResources
 > Task :app:parseDebugLocalResources
 > Task :app:createDebugCompatibleScreenManifests
+> Task :core:common:compileKotlin
 > Task :app:extractDeepLinksDebug FROM-CACHE
+> Task :core:common:compileJava NO-SOURCE
+> Task :core:common:classes UP-TO-DATE
+> Task :core:common:jar
 > Task :app:processDebugMainManifest
 > Task :app:processDebugManifest
 > Task :app:processDebugManifestForPackage
@@ -279,13 +279,14 @@ Starting a Gradle Daemon (subsequent builds will be faster)
 > Task :domain:compileJava NO-SOURCE
 > Task :domain:classes UP-TO-DATE
 > Task :domain:jar
+> Task :core:database:kspDebugKotlin
 
 > Task :data:battery:kspDebugKotlin FAILED
 e: [ksp] [Hilt] @InstallIn, 'value' class is invalid or missing: @dagger.hilt.InstallIn({})
 [1;31m[Hilt] Processing did not complete. See error above for details.[0m - dagger.hilt.InstallIn
 e: Error occurred in KSP, check log for detail
 
-> Task :core:database:kspDebugKotlin
+> Task :core:database:compileDebugKotlin
 
 > Task :data:device:kspDebugKotlin FAILED
 e: [ksp] [Hilt] @InstallIn, 'value' class is invalid or missing: @dagger.hilt.InstallIn({})
@@ -293,7 +294,7 @@ e: [ksp] [Hilt] @InstallIn, 'value' class is invalid or missing: @dagger.hilt.In
 e: Error occurred in KSP, check log for detail
 
 > Task :core:designsystem:compileDebugKotlin
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798010558519.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798010712060.json
 
 FAILURE: Build completed with 2 failures.
 
@@ -341,36 +342,6 @@ org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':data:ba
 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
-	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:116)
-	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
-	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
-	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
-	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
-	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
-	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
-	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
-	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
-	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
-	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
-	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
-	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:44)
-	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
-	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
-	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
-	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:264)
-	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:128)
-	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
-	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
-	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
-	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
-	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
 Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
@@ -503,36 +474,6 @@ Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionExcept
 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
-	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:116)
-	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
-	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
-	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
-	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
-	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
-	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
-	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
-	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
-	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
-	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
-	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
-	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:44)
-	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
-	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
-	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
-	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:264)
-	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:128)
-	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
-	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
-	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
-	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
-	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
 Caused by: org.jetbrains.kotlin.gradle.tasks.CompilationErrorException: Compilation error. See log for more details
@@ -614,6 +555,38 @@ org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':data:de
 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:116)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
+	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:44)
+	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:264)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:128)
+	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
@@ -752,6 +725,38 @@ Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionExcept
 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:116)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
+	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:44)
+	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:264)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:128)
+	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
@@ -789,14 +794,12 @@ Caused by: org.jetbrains.kotlin.gradle.tasks.CompilationErrorException: Compilat
 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:133)
 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runBatch(DefaultConditionalExecutionQueue.java:157)
 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.run(DefaultConditionalExecutionQueue.java:126)
-	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
-	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
-	... 5 more
+	... 7 more
 
 ==============================================================================
 
-BUILD FAILED in 1m 34s
-209 actionable tasks: 148 executed, 61 from cache
+BUILD FAILED in 1m 32s
+210 actionable tasks: 148 executed, 62 from cache
 ===== TEST LOG (tail) =====
 (no test log)
 ===== DEPENDENCY TREES (debugCompileClasspath) =====
@@ -1016,9 +1019,9 @@ debugCompileClasspath - Compile classpath for /debug.
 (*) - Indicates repeated occurrences of a transitive dependency subtree. Gradle expands transitive dependency subtrees only once per project; repeat occurrences only display the root of the subtree, followed by this annotation.
 
 A web-based, searchable dependency report is available by adding the --scan option.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_6-1798010649500.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_6-1798010800885.json
 
-BUILD SUCCESSFUL in 1s
+BUILD SUCCESSFUL in 2s
 1 actionable task: 1 executed
 
 > Task :data:battery:dependencies
@@ -1205,15 +1208,15 @@ debugCompileClasspath - Compile classpath for /debug.
 (*) - Indicates repeated occurrences of a transitive dependency subtree. Gradle expands transitive dependency subtrees only once per project; repeat occurrences only display the root of the subtree, followed by this annotation.
 
 A web-based, searchable dependency report is available by adding the --scan option.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_6-1798010651453.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_6-1798010802998.json
 
 BUILD SUCCESSFUL in 1s
 1 actionable task: 1 executed
 ===== COMPILE --info (dagger classpath lines) =====
 Transforming hilt-android-gradle-plugin-2.51.1.jar (com.google.dagger:hilt-android-gradle-plugin:2.51.1) with ExternalDependencyInstrumentingArtifactTransform
 Transforming dagger-2.28.3.jar (com.google.dagger:dagger:2.28.3) with ExternalDependencyInstrumentingArtifactTransform
-Transforming hilt-android-2.51.1.aar (com.google.dagger:hilt-android:2.51.1) with AarToClassTransform
 Transforming dagger-2.51.1.jar (com.google.dagger:dagger:2.51.1) with IdentityTransform
+Transforming hilt-android-2.51.1.aar (com.google.dagger:hilt-android:2.51.1) with AarToClassTransform
 Transforming hilt-core-2.51.1.jar (com.google.dagger:hilt-core:2.51.1) with IdentityTransform
 Transforming dagger-lint-aar-2.51.1.aar (com.google.dagger:dagger-lint-aar:2.51.1) with AarToClassTransform
 Transforming R.jar with ClasspathEntrySnapshotTransform
@@ -1296,19 +1299,17 @@ Transforming jsr305-3.0.2.jar with ClasspathEntrySnapshotTransform
 Transforming annotations-23.0.0.jar with ClasspathEntrySnapshotTransform
 Transforming android.jar with ClasspathEntrySnapshotTransform
 Transforming core-lambda-stubs.jar with ClasspathEntrySnapshotTransform
-Java source files: /home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/generated/ksp/debug/java/com/omni/core/database/DatabaseModule_ProvideDatabaseFactory.java, /home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/generated/ksp/debug/java/com/omni/core/database/OmniDatabase_Impl.java, /home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/generated/ksp/debug/java/com/omni/core/database/DatabaseModule_ProvideSnapshotDaoFactory.java, /home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/generated/ksp/debug/java/com/omni/core/database/SnapshotDao_Impl.java, /home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/generated/ksp/debug/java/hilt_aggregated_deps/_com_omni_core_database_DatabaseModule.java
-Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JVM, reportCategories=[0, 3], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[]), areFileChangesKnown=false, modifiedFiles=null, deletedFiles=null, classpathChanges=NotAvailableForNonIncrementalRun, workingDir=/home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/kotlin/compileDebugKotlin/cacheable, multiModuleICSettings=MultiModuleICSettings(buildHistoryFile=/home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/kotlin/compileDebugKotlin/local-state/build-history.bin, useModuleDetection=true), usePreciseJavaTracking=true, outputFiles=[/home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/tmp/kotlin-classes/debug, /home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/kotlin/compileDebugKotlin/cacheable, /home/runner/work/PROJECT-OMNI/PROJECT-OMNI/core/database/build/kotlin/compileDebugKotlin/local-state])
 ===== JAR INTEGRITY =====
 --- dagger-2.51.1.jar: /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar
--rw-r--r-- 1 runner runner 45521 Dec 23 07:23 /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar
+-rw-r--r-- 1 runner runner 45521 Dec 23 07:26 /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar
 Archive:  /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.51.1/48cb41ae824574a5c5f961e45c833650bf19c956/dagger-2.51.1.jar
     73593                     76 files
 --- hilt-core-2.51.1.jar: /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar
--rw-r--r-- 1 runner runner 17743 Dec 23 07:23 /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar
+-rw-r--r-- 1 runner runner 17743 Dec 23 07:26 /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar
 Archive:  /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.51.1/ea893fd757e1c12c960441c1a9056b13bf07d8f1/hilt-core-2.51.1.jar
     16366                     47 files
 --- hilt-android aar: /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android/2.51.1/6fa933e0455104ea941d926d24b9ab7c6ef49394/hilt-android-2.51.1.aar
--rw-r--r-- 1 runner runner 82882 Dec 23 07:23 /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android/2.51.1/6fa933e0455104ea941d926d24b9ab7c6ef49394/hilt-android-2.51.1.aar
+-rw-r--r-- 1 runner runner 82882 Dec 23 07:26 /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android/2.51.1/6fa933e0455104ea941d926d24b9ab7c6ef49394/hilt-android-2.51.1.aar
 Archive:  /home/runner/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-android/2.51.1/6fa933e0455104ea941d926d24b9ab7c6ef49394/hilt-android-2.51.1.aar
   Length      Date    Time    Name
 ---------  ---------- -----   ----
@@ -1542,7 +1543,7 @@ info compile exit: 0
 > Task :core:database:generateDebugRFile UP-TO-DATE
 > Task :core:database:kspDebugKotlin UP-TO-DATE
 > Task :core:database:compileDebugKotlin
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_6-1798010656370.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_6-1798010806432.json
 
 BUILD SUCCESSFUL in 1s
 8 actionable tasks: 2 executed, 6 up-to-date
