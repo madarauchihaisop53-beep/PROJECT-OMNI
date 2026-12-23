@@ -79,6 +79,8 @@ dependencies {
     implementation(libs.androidx.navigation.compose)
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.hilt.android)
+    implementation(libs.dagger)
+    implementation(libs.hilt.core)
     implementation(libs.hilt.navigation.compose)
     ksp(libs.hilt.compiler)
 

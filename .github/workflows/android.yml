@@ -81,6 +81,11 @@ jobs:
             echo "===== TEST LOG (tail) ====="
             tail -n 800 /tmp/tests.log 2>/dev/null || echo "(no test log)"
           } > ci-diagnostics/latest.log
+          echo "===== DEPENDENCY TREES (debugCompileClasspath) =====" >> ci-diagnostics/latest.log
+          ./gradlew :core:database:dependencies --configuration debugCompileClasspath >> ci-diagnostics/latest.log 2>&1 || true
+          ./gradlew :data:battery:dependencies --configuration debugCompileClasspath >> ci-diagnostics/latest.log 2>&1 || true
+          echo "===== HILT ARTIFACTS IN GRADLE CACHE =====" >> ci-diagnostics/latest.log
+          find ~/.gradle/caches/modules-2 -iname "*hilt*" -o -iname "*dagger*" 2>/dev/null | head -n 60 >> ci-diagnostics/latest.log || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add ci-diagnostics/latest.log
