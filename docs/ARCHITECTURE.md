@@ -48,7 +48,7 @@
         ▼
  Android APIs (Build, ActivityManager, StatFs, sticky broadcast)
 
- core:designsystem ─┐  (consumed by features + app; depends on nothing internal)
+ core:designsystem ─┐  (consumed by features + app; depends only on core:model)
  privileged:shizuku │  (empty future boundary; NOT depended on by :app)
 ```
 
@@ -60,6 +60,7 @@ Dependency rules (enforced by the Gradle module graph):
 - `data:*` modules depend on `domain` + AndroidX + Hilt; they never depend
   on each other (cross-collector composition happens in
   `data:telemetry`'s snapshot repository via domain interfaces).
+- `core:designsystem` depends only on `core:model` internally (for `TelemetryValue` helpers).
 - `core:database` depends on Room + Hilt only; it knows nothing about
   domain models (mapping lives in `data:telemetry`).
 - `feature:*` modules depend on `domain`, `core:model`, `core:common`,

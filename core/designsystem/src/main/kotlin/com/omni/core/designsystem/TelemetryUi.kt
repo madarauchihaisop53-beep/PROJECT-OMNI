@@ -3,6 +3,8 @@ package com.omni.core.designsystem
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -78,20 +80,15 @@ fun StatusChip(
     }
 }
 
-private fun Modifier.backgroundChip(): Modifier = this.then(
-    Modifier.backgroundShape(OmniColors.SecondaryBackground.copy(alpha = 0.75f), 50)
+private fun Modifier.backgroundChip(): Modifier = background(
+    color = OmniColors.SecondaryBackground.copy(alpha = 0.75f),
+    shape = RoundedCornerShape(50)
 )
 
-private fun Modifier.backgroundCircle(color: Color): Modifier =
-    this.then(Modifier.backgroundShape(color, 50))
-
-private fun Modifier.backgroundShape(color: Color, cornerPercent: Int): Modifier =
-    this.then(
-        androidx.compose.foundation.background(
-            color = color,
-            shape = androidx.compose.foundation.shape.RoundedCornerShape(cornerPercent)
-        )
-    )
+private fun Modifier.backgroundCircle(color: Color): Modifier = background(
+    color = color,
+    shape = RoundedCornerShape(50)
+)
 
 /** Thin, rounded, animated telemetry bar. [fraction] is clamped to 0..1. */
 @Composable
